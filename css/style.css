@@ -13,7 +13,7 @@
 :root {
     --color-text: #1c1c28;
     --color-text-secondary: #5a5a6e;
-    --color-text-muted: #8a8a9a;
+    --color-text-muted: #666676; /* 4.5:1 or better on white and the hero ground */
     --color-bg: #ffffff;
     --color-bg-alt: #f6f7f9;
     --color-accent: #2d4a7a;
@@ -549,7 +549,7 @@ body {
 }
 
 .status-archive {
-    color: #8a6d3b;
+    color: #7a5f2f;
     background: #fdf5e6;
 }
 
@@ -1016,4 +1016,19 @@ body {
     .all-pubs[open] { break-inside: avoid; }
     .timeline::before { background: #ccc; }
     .timeline-marker { background: #666; box-shadow: 0 0 0 2px #666; }
+}
+
+/* --- Accessibility --- */
+.skip-link {
+    position: absolute;
+    left: 0.5rem;
+    top: -3rem;
+    z-index: 1000;
+    padding: 0.5rem 0.9rem;
+    background: var(--color-accent);
+    color: #fff;
+    border-radius: var(--radius-sm);
+}
+.skip-link:focus {
+    top: 0.5rem;
 }
