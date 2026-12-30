@@ -2,32 +2,25 @@
 """
 Build script for rcfduarte.github.io
 
-Fetches data from the Airtable base powering comp-neuro.org and regenerates
+Fetches data from the NocoDB base powering comp-neuro.org and regenerates
 the publications section of the personal site.
 
 Usage:
     python build.py                          # Show help
     python build.py --rebuild                # Rebuild from local data/*.json
-    python build.py --sync                   # Fetch from Airtable first, then build
-    AIRTABLE_TOKEN=pat... python build.py --sync  # With explicit token
+    python build.py --sync                   # Fetch from NocoDB first, then build
 
 Requirements:
     pip install requests
+    NocoDB is reachable on the tailnet only, so --sync runs on RD's machines, not in CI.
 
-Environment variables:
-    AIRTABLE_TOKEN    - Personal access token with read access to website base
-    AIRTABLE_BASE_ID  - Base ID (default: apptd4Eb6LQjzmcKF)
-
-Note:
-    The Airtable PAT must have scope to read the website base (apptd4Eb6LQjzmcKF).
-    If using the MCP token from Desktop/.mcp.json, ensure the token's base access
-    includes both the funding opportunities base and the website base.
+Credentials:
+    url and api_token in ~/.secrets/services/nocodb.json; the token is never printed.
 """
 
 import argparse
 import html
 import json
-import os
 import re
 import sys
 from datetime import date
@@ -37,62 +30,77 @@ ROOT = Path(__file__).parent
 DATA_DIR = ROOT / "data"
 INDEX_PATH = ROOT / "index.html"
 
-AIRTABLE_BASE_ID = os.environ.get("AIRTABLE_BASE_ID", "apptd4Eb6LQjzmcKF")
-AIRTABLE_TOKEN = os.environ.get("AIRTABLE_TOKEN", "")
+NOCODB_SECRETS = Path.home() / ".secrets" / "services" / "nocodb.json"
+NOCODB_BASE = "Research Management"  # base and tables are found by title
 
 
-def fetch_airtable_table(table_name: str, params: dict | None = None) -> list[dict]:
-    """Fetch all records from an Airtable table with pagination."""
+def nocodb_get(path: str, params: dict | None = None) -> dict:
+    """GET one NocoDB v2 API path. Errors never carry the token."""
     import requests
 
-    url = f"https://api.airtable.com/v0/{AIRTABLE_BASE_ID}/{table_name}"
-    headers = {"Authorization": f"Bearer {AIRTABLE_TOKEN}"}
-    params = dict(params or {})
+    try:
+        cfg = json.loads(NOCODB_SECRETS.read_text())
+        url, token = cfg["url"].rstrip("/"), cfg["api_token"]
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        sys.exit(f"ERROR: {NOCODB_SECRETS} needs url and api_token")
+    try:
+        resp = requests.get(url + path, headers={"xc-token": token}, params=params, timeout=30)
+    except requests.RequestException as e:
+        sys.exit(f"ERROR: NocoDB unreachable: {type(e).__name__}")
+    if resp.status_code != 200:
+        sys.exit(f"ERROR: NocoDB GET {path} answered HTTP {resp.status_code}")
+    return resp.json()
 
-    records = []
+
+def nocodb_tables() -> list[dict]:
+    """The tables of the base."""
+    bases = [b["id"] for b in nocodb_get("/api/v2/meta/bases/")["list"] if b["title"] == NOCODB_BASE]
+    if len(bases) != 1:
+        sys.exit(f"ERROR: {len(bases)} NocoDB bases are titled {NOCODB_BASE!r}, expected one")
+    return nocodb_get(f"/api/v2/meta/bases/{bases[0]}/tables")["list"]
+
+
+def fetch_nocodb_table(title: str) -> list[dict]:
+    """Every record of a table, checked against the table's own record count."""
+    ids = [t["id"] for t in nocodb_tables() if t["title"] == title]
+    if len(ids) != 1:
+        sys.exit(f"ERROR: {len(ids)} tables are titled {title!r}, expected one")
+    path = f"/api/v2/tables/{ids[0]}/records"
+    records: list[dict] = []
     while True:
-        resp = requests.get(url, headers=headers, params=params)
-        resp.raise_for_status()
-        data = resp.json()
-        records.extend(data.get("records", []))
-        offset = data.get("offset")
-        if not offset:
+        page = nocodb_get(path, {"limit": 100, "offset": len(records), "sort": "Id"})
+        records.extend(page["list"])
+        if page["pageInfo"]["isLastPage"] or not page["list"]:
             break
-        params["offset"] = offset
+    count = nocodb_get(f"{path}/count")["count"]
+    if len(records) != count:
+        sys.exit(f"ERROR: read {len(records)} of {count} {title} records; nothing written")
+    return records
 
-    return [r["fields"] for r in records]
 
-
-def sync_from_airtable():
-    """Download publications from Airtable and save to data/publications.json."""
-    if not AIRTABLE_TOKEN:
-        print("ERROR: Set AIRTABLE_TOKEN environment variable", file=sys.stderr)
-        sys.exit(1)
-
+def sync_from_nocodb():
+    """Download publications from NocoDB and save to data/publications.json."""
     DATA_DIR.mkdir(exist_ok=True)
 
-    # Fetch all publications sorted by date descending
     print("Fetching Publications...")
-    all_records = fetch_airtable_table("Publications", {
-        "sort[0][field]": "Release Date",
-        "sort[0][direction]": "desc",
-    })
+    all_records = fetch_nocodb_table("Publications")
+    all_records.sort(key=lambda f: f.get("Release Date") or "", reverse=True)
 
-    # Filter to published + public
+    # Published papers marked public and approved for the web (the Published checkbox)
     pubs = []
     for f in all_records:
-        if f.get("Status") == "Published" and f.get("Public?"):
+        if f.get("Status") == "Published" and f.get("Public?") and f.get("Published"):
             pubs.append({
-                "title": f.get("Title", ""),
-                "apa": f.get("APA-style Reference", ""),
-                "journal": f.get("Publication", ""),
-                "doi": f.get("DOI", ""),
-                "url": f.get("URL", ""),
-                "date": f.get("Release Date", ""),
-                "year": f.get("Release Date", "")[:4] if f.get("Release Date") else "",
-                "type": f.get("Type", ""),
+                "title": f.get("Title") or "",
+                "apa": f.get("APA-style Reference") or "",
+                "journal": f.get("Publication") or "",
+                "doi": f.get("DOI") or "",
+                "url": f.get("URL") or "",
+                "date": f.get("Release Date") or "",
+                "year": (f.get("Release Date") or "")[:4],
+                "type": f.get("Type") or "",
                 "featured": bool(f.get("Featured")),
-                "impact": f.get("Impact", 0),
+                "impact": f.get("Impact") or 0,
             })
 
     (DATA_DIR / "publications.json").write_text(
@@ -300,59 +308,27 @@ def update_sitemap():
 
 
 def list_tables():
-    """List all tables in the Airtable base."""
-    import requests
-
-    if not AIRTABLE_TOKEN:
-        print("ERROR: Set AIRTABLE_TOKEN environment variable", file=sys.stderr)
-        sys.exit(1)
-
-    url = f"https://api.airtable.com/v0/meta/bases/{AIRTABLE_BASE_ID}/tables"
-    headers = {"Authorization": f"Bearer {AIRTABLE_TOKEN}"}
-    resp = requests.get(url, headers=headers)
-    resp.raise_for_status()
-
-    for table in resp.json().get("tables", []):
-        print(f"\nTABLE: {table['name']} (id: {table['id']})")
-        for field in table.get("fields", []):
-            print(f"  - {field['name']} ({field['type']})")
-
-
-def load_mcp_token():
-    """Try loading the Airtable token from the Desktop MCP config."""
-    global AIRTABLE_TOKEN
-    mcp_path = Path.home() / "Desktop" / ".mcp.json"
-    if mcp_path.exists():
-        try:
-            config = json.loads(mcp_path.read_text())
-            token = config["mcpServers"]["airtable"]["env"]["AIRTABLE_API_KEY"]
-            if token:
-                AIRTABLE_TOKEN = token
-                print(f"Loaded Airtable token from {mcp_path}")
-                return True
-        except (KeyError, json.JSONDecodeError):
-            pass
-    return False
+    """List all tables in the NocoDB base with their fields."""
+    for table in nocodb_tables():
+        print(f"\nTABLE: {table['title']}")
+        for col in nocodb_get(f"/api/v2/meta/tables/{table['id']}")["columns"]:
+            print(f"  - {col['title']} ({col['uidt']})")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Build rcfduarte.github.io")
     parser.add_argument("--sync", action="store_true",
-                        help="Fetch from Airtable and rebuild index.html")
+                        help="Fetch from NocoDB and rebuild index.html")
     parser.add_argument("--list-tables", action="store_true",
-                        help="List Airtable tables and fields")
+                        help="List NocoDB tables and fields")
     parser.add_argument("--rebuild", action="store_true",
-                        help="Rebuild index.html from local data/*.json (no Airtable fetch)")
+                        help="Rebuild index.html from local data/*.json (no NocoDB fetch)")
     args = parser.parse_args()
-
-    # Auto-load token from MCP config if not in environment
-    if not AIRTABLE_TOKEN and (args.sync or args.list_tables):
-        load_mcp_token()
 
     if args.list_tables:
         list_tables()
     elif args.sync:
-        pubs = sync_from_airtable()
+        pubs = sync_from_nocodb()
         rebuild_index(pubs)
         update_sitemap()
     elif args.rebuild:
