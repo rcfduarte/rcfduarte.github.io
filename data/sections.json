@@ -1,0 +1,247 @@
+{
+  "about": "I study *how the brain computes the mind*. My research combines mathematical modeling, biophysics, and dynamical systems theory to build mechanistic models of cortical circuits—from molecular and synaptic processes through dendritic integration and network dynamics to cognitive function. I argue for an integrative approach where biological constraints at every level guide computational models, establishing causal links between biophysical mechanisms and neural computation. I lead the [Computational Neuroscience & Neural Computation](https://comp-neuro.org) group at the Center for Neuroscience and Cell Biology, University of Coimbra.\n\nI design and implement large-scale spiking neural network simulations, develop custom analysis and benchmarking tools, and build research software for the computational neuroscience community. I work daily with Python, PyTorch, JAX, and the NEST simulator, and have led computing projects on high-performance infrastructure at the Jülich Supercomputing Centre and, more recently, at the [Portuguese National Advanced Computing Infrastructure](https://rnca.fccn.pt/en/incd/). My technical work spans biophysical modeling, machine learning and AI, dynamical systems analysis, and scientific software engineering.\n\nBefore establishing my group in Coimbra, I held a tenured Assistant Professorship in Cognitive Artificial Intelligence at Radboud University, worked as a postdoctoral fellow at the Forschungszentrum Jülich, and completed a joint PhD across the University of Freiburg and the University of Edinburgh through the Erasmus Mundus EuroSPIN programme (summa cum laude). I write about neuroscience and AI-augmented research at [Grounded Neuro](https://groundedneuro.substack.com).",
+  "research_intro": "My research programme bridges cognition and biophysics through computational modeling, unified by dynamical systems theory and a commitment to biological plausibility.",
+  "themes": [
+    {
+      "name": "Compartmentalized learning",
+      "summary": "The calcium that enters a dendritic spine sets whether and how plasticity is induced, and the signalling it triggers is thought to be shared with neighbouring synapses. I build biophysical models, constrained by published dendritic and plasticity recordings, to ask which synapses change, how excitation and inhibition stay balanced in each compartment, and how a cell keeps its operating point while it learns.",
+      "tags": [
+        "plasticity",
+        "synapse",
+        "biophysics",
+        "homeostasis",
+        "learning"
+      ]
+    },
+    {
+      "name": "Biophysical digital twins",
+      "summary": "A digital twin is a model fitted to one individual system, such as a patient, a culture or a tissue sample, that predicts the effect of interventions on that same system. I aim to build twins as a family of models, from recurrent networks and neural ODEs to spiking cortical circuits with explicit cell types.",
+      "tags": [
+        "biophysics",
+        "microcircuit",
+        "population",
+        "dynamics"
+      ]
+    },
+    {
+      "name": "Learning from local signals: algorithms and theory",
+      "summary": "Brains learn without a separate backward pass. I study learning rules that use only what a synapse can access: its own activity, its local chemistry and a diffuse signal such as reward. On the theory side, I ask what coupled molecular plasticity actually optimises.",
+      "tags": [
+        "learning",
+        "plasticity",
+        "SNN",
+        "computation"
+      ]
+    },
+    {
+      "name": "Learning the structure of sequences",
+      "summary": "Language, movement and decision-making all rely on the structure of event sequences. I ask how receptor composition, calcium, plasticity and long-range input shape what a circuit can learn about that structure, and co-develop SymSeqBench to make such comparisons reproducible.",
+      "tags": [
+        "sequence-learning",
+        "compositionality",
+        "AGL",
+        "learning",
+        "computation"
+      ]
+    }
+  ],
+  "projects": [
+    "Biophysical bases of sequence learning",
+    "Compartmentalized heterosynaptic plasticity",
+    "Adaptive Homeostasis",
+    "Modeling Pathological and Physiological Neural Processes of Visual Attention in Epilepsy"
+  ],
+  "skills": {
+    "Simulation & Biophysical Modeling": [
+      "NEST",
+      "NESTML",
+      "Arbor",
+      "NEURON",
+      "Multi-compartment Models",
+      "Spiking Networks",
+      "Conductance-based Synapses",
+      "Calcium-based Plasticity Models"
+    ],
+    "Machine Learning & NeuroAI": [
+      "JAX",
+      "PyTorch",
+      "RNNs",
+      "Neural ODEs",
+      "Local Learning Rules",
+      "Reinforcement Learning",
+      "Brain-inspired Computing"
+    ],
+    "Model Fitting & Validation": [
+      "Differentiable Simulation",
+      "Bayesian Optimization",
+      "Optuna",
+      "Benchmarking Against Recordings",
+      "Ablation Studies"
+    ],
+    "Dynamical Systems & Theory": [
+      "State-space Analysis",
+      "Attractor Dynamics",
+      "Metastability",
+      "Reservoir Computing",
+      "Bifurcation Analysis",
+      "Lyapunov Exponents"
+    ],
+    "Scientific Computing & HPC": [
+      "Python",
+      "C++",
+      "NumPy",
+      "SciPy",
+      "Numba",
+      "SLURM",
+      "MPI",
+      "OpenMP",
+      "HPC Clusters"
+    ],
+    "Data Analysis & Research Software": [
+      "Population Dynamics",
+      "Manifold Learning",
+      "MEA Analysis",
+      "Symbolic Sequence Analysis",
+      "Git",
+      "CI/CD",
+      "Reproducible Workflows",
+      "Open Source"
+    ]
+  },
+  "software": [
+    {
+      "name": "paper-template",
+      "badge": "active",
+      "summary": "A portable LaTeX template that takes a manuscript from draft through review to the camera-ready version.",
+      "url": "https://github.com/CNNC-Lab/paper-template",
+      "doi": ""
+    },
+    {
+      "name": "labflow",
+      "badge": "active",
+      "summary": "A workflow manager for reproducible experiments and transparent SLURM submission on HPC systems.",
+      "url": "https://github.com/CNNC-Lab/labflow",
+      "doi": ""
+    },
+    {
+      "name": "SymSeq",
+      "badge": "active",
+      "summary": "A Python library to define, generate and analyse symbolic sequences, the core of the SymSeqBench framework for rule-based sequence learning.",
+      "url": "https://github.com/symseqbench/SymSeq",
+      "doi": ""
+    },
+    {
+      "name": "MEA-Flow",
+      "badge": "active",
+      "summary": "A Python library for multi-electrode array data analysis with a focus on neural population dynamics, manifold learning, and latent state-space analysis.",
+      "url": "https://github.com/CNNC-Lab/mea-flow",
+      "doi": "https://doi.org/10.5281/zenodo.18101939"
+    },
+    {
+      "name": "NESTML",
+      "badge": "contributor",
+      "summary": "Co-author of the language and code generator for neuron and synapse models in NEST.",
+      "url": "https://zenodo.org/records/4740083",
+      "doi": "https://doi.org/10.5281/zenodo.4740082"
+    },
+    {
+      "name": "NEST",
+      "badge": "contributor",
+      "summary": "Contributions to the NEST simulator ecosystem, including neuron and synapse model implementations.",
+      "url": "https://zenodo.org/records/32969",
+      "doi": "https://doi.org/10.5281/zenodo.32969"
+    }
+  ],
+  "earlier": [
+    {
+      "name": "Neural Microcircuit Simulation and Analysis Toolkit (NMSAT)",
+      "url": "https://doi.org/10.5281/zenodo.594850"
+    },
+    {
+      "name": "FNA: Functional Neural Architectures",
+      "url": "https://doi.org/10.5281/zenodo.5648150"
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Introduction to Scientific Programming",
+      "programme": "PhD programme (idpIN), CNC-UC, University of Coimbra",
+      "kind": "Course Design & Coordination",
+      "years": "2025–2026",
+      "highlight": "",
+      "url": "https://github.com/CNNC-Lab/intscipro"
+    },
+    {
+      "course": "Systems & Computational Neuroscience",
+      "programme": "Advanced course (idpIN/PDBEB), CNC-UC",
+      "kind": "Course Design & Coordination",
+      "years": "2026",
+      "highlight": "Intensive course with international guest lecturers",
+      "url": ""
+    },
+    {
+      "course": "Neural Dynamics & Computation",
+      "programme": "Seminar series, CNC-UC (hybrid)",
+      "kind": "Course Design & Coordination",
+      "years": "2026",
+      "highlight": "",
+      "url": ""
+    },
+    {
+      "course": "Summer School in Computational Biology",
+      "programme": "University of Coimbra",
+      "kind": "Guest Lectures & Schools",
+      "years": "2024–2026",
+      "highlight": "",
+      "url": ""
+    },
+    {
+      "course": "Synapse Assembly, Function and Plasticity",
+      "programme": "PDBEB and idpIN doctoral programmes, CNC-UC",
+      "kind": "Guest Lectures & Schools",
+      "years": "2024–2026",
+      "highlight": "",
+      "url": ""
+    },
+    {
+      "course": "Neuroinspired Computing",
+      "programme": "RWTH Aachen University and Forschungszentrum Jülich",
+      "kind": "Guest Lectures & Schools",
+      "years": "2020–2026",
+      "highlight": "",
+      "url": ""
+    },
+    {
+      "course": "SymSeqBench tutorial",
+      "programme": "Champalimaud Research Theory Seminar Series, Lisbon",
+      "kind": "Guest Lectures & Schools",
+      "years": "2026",
+      "highlight": "",
+      "url": ""
+    },
+    {
+      "course": "Neuronal Circuits & Behavior",
+      "programme": "PDBEB doctoral programme and MBCM master, University of Coimbra",
+      "kind": "Guest Lectures & Schools",
+      "years": "2024–2025",
+      "highlight": "",
+      "url": ""
+    },
+    {
+      "course": "Neural Computation",
+      "programme": "MSc AI, Radboud University",
+      "kind": "Course Design & Coordination",
+      "years": "2021–2023",
+      "highlight": "9.5/10 student evaluations",
+      "url": ""
+    },
+    {
+      "course": "Reinforcement Learning",
+      "programme": "BSc AI, Radboud University",
+      "kind": "Course Design & Coordination",
+      "years": "2021–2023",
+      "highlight": "250+ students · Educational Innovation Award",
+      "url": ""
+    }
+  ]
+}

@@ -1,7 +1,33 @@
 [
   {
+    "title": "Dendritic plateaus and inhibition let Hebbian assemblies learn serial order",
+    "apa": "Quaresima, A., Duarte, R., Hagoort, P., & Fitz, H. (2027). Dendritic plateaus and inhibition let Hebbian assemblies learn serial order. Computational and Systems Neuroscience (COSYNE 2027), Montréal, Canada. [Conference abstract, accepted]",
+    "journal": "Computational and Systems Neuroscience (COSYNE 2027)",
+    "doi": "",
+    "url": "",
+    "date": "2027-03-11",
+    "year": "2027",
+    "type": "Conference Paper",
+    "featured": false,
+    "impact": 0,
+    "bibtex": "@inproceedings{quaresima2027dendritic,\n  author = {Quaresima, Alessio and Duarte, Renato and Hagoort, Peter and Fitz, Hartmut},\n  title = {{Dendritic plateaus and inhibition let Hebbian assemblies learn serial order}},\n  booktitle = {{Computational and Systems Neuroscience (COSYNE 2027), Montréal, Canada}},\n  note = {Conference abstract, accepted},\n  year = {2027}\n}"
+  },
+  {
+    "title": "Attractor dynamics of ambiguous face recognition in an interpretable recurrent neural network",
+    "apa": "Aleixo, B., Duarte, R., Sales, F., & Castelo-Branco, M. (2026). Attractor dynamics of ambiguous face recognition in an interpretable recurrent neural network. 5th Annual Meeting of CIBIT, Coimbra, Portugal. [Conference abstract]",
+    "journal": "5th Annual Meeting of CIBIT",
+    "doi": "",
+    "url": "",
+    "date": "2026-11-27",
+    "year": "2026",
+    "type": "Conference Paper",
+    "featured": false,
+    "impact": 0,
+    "bibtex": "@inproceedings{aleixo2026attractor,\n  author = {Aleixo, Beatriz and Duarte, Renato and Sales, Francisco and Castelo-Branco, Miguel},\n  title = {{Attractor dynamics of ambiguous face recognition in an interpretable recurrent neural network}},\n  booktitle = {{5th Annual Meeting of CIBIT, Coimbra, Portugal}},\n  note = {Conference abstract},\n  year = {2026}\n}"
+  },
+  {
     "title": "Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons",
-    "apa": "Barros, B., Figueiredo, R., & Duarte, R. (2026). Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639926",
+    "apa": "Barros, B., Figueiredo, R., & Duarte, R. (2026). Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons. 35th Annual Computational Neuroscience Meeting (CNS*2026). https://doi.org/10.5281/zenodo.22639926 [Conference abstract]",
     "journal": "Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026)",
     "doi": "doi.org/10.5281/zenodo.22639926",
     "url": "https://zenodo.org/doi/10.5281/zenodo.22639926",
@@ -9,11 +35,12 @@
     "year": "2026",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@inproceedings{barros2026compartmentalized,\n  author = {Barros, Beatriz and Figueiredo, Raquel and Duarte, Renato},\n  title = {{Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons}},\n  booktitle = {{35th Annual Computational Neuroscience Meeting (CNS*2026)}},\n  note = {Conference abstract},\n  year = {2026},\n  doi = {10.5281/zenodo.22639926}\n}"
   },
   {
     "title": "Adaptive Homeostasis: Coupling Synaptic Plasticity, Homeostatic Scaling, and Intrinsic Plasticity",
-    "apa": "Figueiredo, R., & Duarte, R. (2026). Adaptive homeostasis: Coupling synaptic plasticity, homeostatic scaling, and intrinsic plasticity [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639877",
+    "apa": "Figueiredo, R., & Duarte, R. (2026). Adaptive homeostasis: Coupling synaptic plasticity, homeostatic scaling, and intrinsic plasticity. 35th Annual Computational Neuroscience Meeting (CNS*2026). https://doi.org/10.5281/zenodo.22639877 [Conference abstract]",
     "journal": "Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026)",
     "doi": "doi.org/10.5281/zenodo.22639877",
     "url": "https://zenodo.org/doi/10.5281/zenodo.22639877",
@@ -21,11 +48,12 @@
     "year": "2026",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@inproceedings{figueiredo2026adaptive,\n  author = {Figueiredo, Raquel and Duarte, Renato},\n  title = {{Adaptive homeostasis: Coupling synaptic plasticity, homeostatic scaling, and intrinsic plasticity}},\n  booktitle = {{35th Annual Computational Neuroscience Meeting (CNS*2026)}},\n  note = {Conference abstract},\n  year = {2026},\n  doi = {10.5281/zenodo.22639877}\n}"
   },
   {
     "title": "Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks",
-    "apa": "Barros, B., & Duarte, R. (2026). Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639869",
+    "apa": "Barros, B., & Duarte, R. (2026). Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks. 35th Annual Computational Neuroscience Meeting (CNS*2026). https://doi.org/10.5281/zenodo.22639869 [Conference abstract]",
     "journal": "Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026)",
     "doi": "doi.org/10.5281/zenodo.22639869",
     "url": "https://zenodo.org/doi/10.5281/zenodo.22639869",
@@ -33,11 +61,12 @@
     "year": "2026",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@inproceedings{barros2026compartment,\n  author = {Barros, Beatriz and Duarte, Renato},\n  title = {{Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks}},\n  booktitle = {{35th Annual Computational Neuroscience Meeting (CNS*2026)}},\n  note = {Conference abstract},\n  year = {2026},\n  doi = {10.5281/zenodo.22639869}\n}"
   },
   {
     "title": "SymSeqBench: a unified framework for the generation and analysis of rule-based symbolic sequences and datasets",
-    "apa": "Zajzon, B., Bouhadjar, Y., Fabre, M., Schmidt, F., Ostendorf, N., Neftci, E., Morrison, A., & Duarte, R. (2025). SymSeqBench: A unified framework for the generation and analysis of rule-based symbolic sequences and datasets (No. arXiv:2512.24977; Version 1). arXiv. https://doi.org/10.48550/arXiv.2512.24977\n",
+    "apa": "Zajzon, B., Bouhadjar, Y., Fabre, M., Schmidt, F., Ostendorf, N., Neftci, E., Morrison, A., & Duarte, R. (2025). SymSeqBench: A unified framework for the generation and analysis of rule-based symbolic sequences and datasets. arXiv. https://doi.org/10.48550/arXiv.2512.24977 [Preprint]",
     "journal": "arXiv",
     "doi": " https://doi.org/10.48550/arXiv.2512.24977",
     "url": "https://arxiv.org/abs/2512.24977",
@@ -45,11 +74,12 @@
     "year": "2025",
     "type": "Preprint",
     "featured": true,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@misc{zajzon2025symseqbench,\n  author = {Zajzon, Barna and Bouhadjar, Younes and Fabre, Maxime and Schmidt, Felix and Ostendorf, Noah and Neftci, Emre and Morrison, Abigail and Duarte, Renato},\n  title = {{SymSeqBench: A unified framework for the generation and analysis of rule-based symbolic sequences and datasets}},\n  publisher = {arXiv},\n  note = {Preprint},\n  year = {2025},\n  doi = {10.48550/arXiv.2512.24977}\n}"
   },
   {
     "title": "Nonlinear dendritic integration supports Up-Down states in single neurons",
-    "apa": "Quaresima, A., Fitz, H., Hagoort, P., & Duarte, R. (2025). Nonlinear dendritic integration supports up-down states in single neurons. Journal of Neuroscience. https://doi.org/10.1523/JNEUROSCI.1701-24.2025",
+    "apa": "Quaresima, A., Fitz, H., Hagoort, P., & Duarte, R. (2025). Nonlinear dendritic integration supports Up–Down states in single neurons. The Journal of Neuroscience, 45(26), e1701242025. https://doi.org/10.1523/JNEUROSCI.1701-24.2025",
     "journal": "The Journal of Neuroscience",
     "doi": "doi.org/10.1523/JNEUROSCI.1701-24.2025",
     "url": "https://www.jneurosci.org/content/early/2025/05/06/JNEUROSCI.1701-24.2025",
@@ -57,7 +87,8 @@
     "year": "2025",
     "type": "Journal Article",
     "featured": true,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@article{quaresima2025nonlinear,\n  author = {Quaresima, Alessio and Fitz, Hartmut and Hagoort, Peter and Duarte, Renato},\n  title = {{Nonlinear dendritic integration supports Up–Down states in single neurons}},\n  journal = {The Journal of Neuroscience},\n  year = {2025},\n  volume = {45},\n  number = {26},\n  pages = {e1701242025},\n  doi = {10.1523/JNEUROSCI.1701-24.2025}\n}"
   },
   {
     "title": "A layered microcircuit model of Somatosensory cortex with three interneuron types and cell-type-specific short-term plasticity",
@@ -69,7 +100,8 @@
     "year": "2024",
     "type": "Journal Article",
     "featured": true,
-    "impact": 2
+    "impact": 2,
+    "bibtex": "@article{jiang2024layered,\n  author = {Jiang, Han-Jia and Qi, Guanxiao and Duarte, Renato and Feldmeyer, Dirk and {van Albada}, Sacha J.},\n  title = {{A layered microcircuit model of somatosensory cortex with three interneuron types and cell-type-specific short-term plasticity}},\n  journal = {Cerebral Cortex},\n  year = {2024},\n  volume = {34},\n  number = {9},\n  pages = {bhae378},\n  doi = {10.1093/cercor/bhae378}\n}"
   },
   {
     "title": "Phenomenological modeling of diverse and heterogeneous synaptic dynamics at natural density",
@@ -81,11 +113,12 @@
     "year": "2024",
     "type": "Book Section",
     "featured": true,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@incollection{korcsakgorzo2024phenomenological,\n  author = {Korcsak-Gorzo, Agnes and Linssen, Charl and Albers, Jasper and Dasbach, Stefan and Duarte, Renato and Kunkel, Susanne and Morrison, Abigail and Senk, Johanna and Stapmanns, Jonas and Tetzlaff, Tom and Diesmann, Markus and {van Albada}, Sacha J.},\n  title = {{Phenomenological modeling of diverse and heterogeneous synaptic dynamics at natural density}},\n  editor = {Lübke, Joachim H. R. and Rollenhagen, Astrid},\n  booktitle = {{New Aspects in Analyzing the Synaptic Organization of the Brain}},\n  publisher = {Springer US},\n  year = {2024},\n  pages = {277--321},\n  doi = {10.1007/978-1-0716-4019-7_15}\n}"
   },
   {
     "title": "The Tripod neuron: a minimal structural reduction of the dendritic tree",
-    "apa": "Quaresima, A., Fitz, H., Duarte, R., Broek, D. van den, Hagoort, P., & Petersson, K. M. (2023). The Tripod neuron: A minimal structural reduction of the dendritic tree. The Journal of Physiology, 601(15), 3265–3295. https://doi.org/10.1113/JP283399",
+    "apa": "Quaresima, A., Fitz, H., Duarte, R., van den Broek, D., Hagoort, P., & Petersson, K. M. (2023). The Tripod neuron: A minimal structural reduction of the dendritic tree. The Journal of Physiology, 601(15), 3265–3295. https://doi.org/10.1113/JP283399",
     "journal": "The Journal of Physiology",
     "doi": "doi.org/10.1113/JP283399",
     "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP283399",
@@ -93,11 +126,12 @@
     "year": "2023",
     "type": "Journal Article",
     "featured": true,
-    "impact": 5
+    "impact": 5,
+    "bibtex": "@article{quaresima2023tripod,\n  author = {Quaresima, Alessio and Fitz, Hartmut and Duarte, Renato and {van den Broek}, Dick and Hagoort, Peter and Petersson, Karl Magnus},\n  title = {{The Tripod neuron: A minimal structural reduction of the dendritic tree}},\n  journal = {The Journal of Physiology},\n  year = {2023},\n  volume = {601},\n  number = {15},\n  pages = {3265--3295},\n  doi = {10.1113/JP283399}\n}"
   },
   {
     "title": "A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems",
-    "apa": "Schulte to Brinke, T., Dick, M., Duarte, R., & Morrison, A. (2023). A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems. Scientific Reports, 13, 10517. https://doi.org/10.1038/s41598-023-37604-0",
+    "apa": "Schulte to Brinke, T., Dick, M., Duarte, R., & Morrison, A. (2023). A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems. Scientific Reports, 13(1), 10517. https://doi.org/10.1038/s41598-023-37604-0",
     "journal": "Scientific Reports",
     "doi": "doi.org/10.1038/s41598-023-37604-0",
     "url": "https://www.nature.com/articles/s41598-023-37604-0",
@@ -105,11 +139,12 @@
     "year": "2023",
     "type": "Journal Article",
     "featured": true,
-    "impact": 1
+    "impact": 1,
+    "bibtex": "@article{schultetobrinke2023refined,\n  author = {{Schulte to Brinke}, Tobias and Dick, Michael and Duarte, Renato and Morrison, Abigail},\n  title = {{A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems}},\n  journal = {Scientific Reports},\n  year = {2023},\n  volume = {13},\n  number = {1},\n  pages = {10517},\n  doi = {10.1038/s41598-023-37604-0}\n}"
   },
   {
     "title": "Towards reproducible models of sequence learning: replication and analysis of a modular spiking network with reward-based learning",
-    "apa": "Zajzon, B., Duarte, R., & Morrison, A. (2023). Toward reproducible models of sequence learning: Replication and analysis of a modular spiking network with reward-based learning. Frontiers in Integrative Neuroscience, 17. https://doi.org/10.3389/fnint.2023.935177",
+    "apa": "Zajzon, B., Duarte, R., & Morrison, A. (2023). Toward reproducible models of sequence learning: Replication and analysis of a modular spiking network with reward-based learning. Frontiers in Integrative Neuroscience, 17, 935177. https://doi.org/10.3389/fnint.2023.935177",
     "journal": "Frontiers in Integrative Neuroscience",
     "doi": "doi.org/10.3389/fnint.2023.935177",
     "url": "https://www.frontiersin.org/journals/integrative-neuroscience/articles/10.3389/fnint.2023.935177/full",
@@ -117,7 +152,8 @@
     "year": "2023",
     "type": "Journal Article",
     "featured": false,
-    "impact": 2
+    "impact": 2,
+    "bibtex": "@article{zajzon2023toward,\n  author = {Zajzon, Barna and Duarte, Renato and Morrison, Abigail},\n  title = {{Toward reproducible models of sequence learning: Replication and analysis of a modular spiking network with reward-based learning}},\n  journal = {Frontiers in Integrative Neuroscience},\n  year = {2023},\n  volume = {17},\n  pages = {935177},\n  doi = {10.3389/fnint.2023.935177}\n}"
   },
   {
     "title": "Signal denoising through topographic modularity of neural circuits",
@@ -129,11 +165,12 @@
     "year": "2023",
     "type": "Journal Article",
     "featured": true,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@article{zajzon2023signal,\n  author = {Zajzon, Barna and Dahmen, David and Morrison, Abigail and Duarte, Renato},\n  title = {{Signal denoising through topographic modularity of neural circuits}},\n  journal = {eLife},\n  year = {2023},\n  volume = {12},\n  pages = {e77009},\n  doi = {10.7554/eLife.77009}\n}"
   },
   {
     "title": "Characteristic columnar connectivity caters to cortical computation: Replication, simulation, and evaluation of a microcircuit model",
-    "apa": "Schulte to Brinke, T., Duarte, R., & Morrison, A. (2022). Characteristic columnar connectivity caters to cortical computation: Replication, simulation, and evaluation of a microcircuit model. Frontiers in Integrative Neuroscience, 16. https://doi.org/10.3389/fnint.2022.923468",
+    "apa": "Schulte to Brinke, T., Duarte, R., & Morrison, A. (2022). Characteristic columnar connectivity caters to cortical computation: Replication, simulation, and evaluation of a microcircuit model. Frontiers in Integrative Neuroscience, 16, 923468. https://doi.org/10.3389/fnint.2022.923468",
     "journal": "Frontiers in Integrative Neuroscience",
     "doi": "doi.org/10.3389/fnint.2022.923468",
     "url": "https://www.frontiersin.org/journals/integrative-neuroscience/articles/10.3389/fnint.2022.923468/full",
@@ -141,11 +178,12 @@
     "year": "2022",
     "type": "Journal Article",
     "featured": false,
-    "impact": 4
+    "impact": 4,
+    "bibtex": "@article{schultetobrinke2022characteristic,\n  author = {{Schulte to Brinke}, Tobias and Duarte, Renato and Morrison, Abigail},\n  title = {{Characteristic columnar connectivity caters to cortical computation: Replication, simulation, and evaluation of a microcircuit model}},\n  journal = {Frontiers in Integrative Neuroscience},\n  year = {2022},\n  volume = {16},\n  pages = {923468},\n  doi = {10.3389/fnint.2022.923468}\n}"
   },
   {
     "title": "Unsupervised learning and clustered connectivity enhance reinforcement learning in Spiking Neural Networks",
-    "apa": "Weidel, P., Duarte, R., & Morrison, A. (2021). Unsupervised Learning and Clustered Connectivity Enhance Reinforcement Learning in Spiking Neural Networks. Frontiers in Computational Neuroscience, 15. https://doi.org/10.3389/fncom.2021.543872",
+    "apa": "Weidel, P., Duarte, R., & Morrison, A. (2021). Unsupervised learning and clustered connectivity enhance reinforcement learning in spiking neural networks. Frontiers in Computational Neuroscience, 15, 543872. https://doi.org/10.3389/fncom.2021.543872",
     "journal": "Frontiers in Computational Neuroscience",
     "doi": "doi.org/10.3389/fncom.2021.543872",
     "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2021.543872/full",
@@ -153,31 +191,8 @@
     "year": "2021",
     "type": "Journal Article",
     "featured": true,
-    "impact": 21
-  },
-  {
-    "title": "Neuronal spike-rate adaptation supports working memory in language processing",
-    "apa": "Fitz, H., Uhlmann, M., Van Den Broek, D., Duarte, R., Hagoort, P., & Petersson, K. M. (2020). Neuronal spike-rate adaptation supports working memory in language processing. Proceedings of the National Academy of Sciences of the United States of America, 117(34), 20881–20889. https://doi.org/10.1073/pnas.2000222117\n",
-    "journal": "Proceedings of the National Academy of Sciences (PNAS)",
-    "doi": "doi.org/10.1073/pnas.2000222117",
-    "url": "https://www.pnas.org/doi/full/10.1073/pnas.2000222117",
-    "date": "2020-08-25",
-    "year": "2020",
-    "type": "Journal Article",
-    "featured": true,
-    "impact": 31
-  },
-  {
-    "title": "Passing the Message: Representation Transfer in Modular Balanced Networks",
-    "apa": "Zajzon, B., Mahmoudian, S., Morrison, A., & Duarte, R. (2019). Passing the Message: Representation Transfer in Modular Balanced Networks. Frontiers in Computational Neuroscience, 13, 79. https://doi.org/10.3389/fncom.2019.00079",
-    "journal": "Frontiers in Computational Neuroscience",
-    "doi": "doi.org/10.3389/fncom.2019.00079",
-    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2019.00079/full",
-    "date": "2019-12-05",
-    "year": "2019",
-    "type": "Journal Article",
-    "featured": false,
-    "impact": 8
+    "impact": 21,
+    "bibtex": "@article{weidel2021unsupervised,\n  author = {Weidel, Philipp and Duarte, Renato and Morrison, Abigail},\n  title = {{Unsupervised learning and clustered connectivity enhance reinforcement learning in spiking neural networks}},\n  journal = {Frontiers in Computational Neuroscience},\n  year = {2021},\n  volume = {15},\n  pages = {543872},\n  doi = {10.3389/fncom.2021.543872}\n}"
   },
   {
     "title": "Firing rate homeostasis counteracts changes in stability of recurrent neural networks caused by synapse loss in Alzheimer's disease",
@@ -185,15 +200,42 @@
     "journal": "PLoS Computational Biology",
     "doi": "doi.org/10.1371/journal.pcbi.1007790",
     "url": "https://journals.plos.org/ploscompbiol/article/metrics?id=10.1371/journal.pcbi.1007790",
-    "date": "2019-08-25",
+    "date": "2020-08-25",
+    "year": "2020",
+    "type": "Journal Article",
+    "featured": false,
+    "impact": 13,
+    "bibtex": "@article{bachmann2020firing,\n  author = {Bachmann, Claudia and Tetzlaff, Tom and Duarte, Renato and Morrison, Abigail},\n  title = {{Firing rate homeostasis counteracts changes in stability of recurrent neural networks caused by synapse loss in Alzheimer's disease}},\n  journal = {PLOS Computational Biology},\n  year = {2020},\n  volume = {16},\n  number = {8},\n  pages = {e1007790},\n  doi = {10.1371/journal.pcbi.1007790}\n}"
+  },
+  {
+    "title": "Neuronal spike-rate adaptation supports working memory in language processing",
+    "apa": "Fitz, H., Uhlmann, M., van den Broek, D., Duarte, R., Hagoort, P., & Petersson, K. M. (2020). Neuronal spike-rate adaptation supports working memory in language processing. Proceedings of the National Academy of Sciences, 117(34), 20881–20889. https://doi.org/10.1073/pnas.2000222117",
+    "journal": "Proceedings of the National Academy of Sciences (PNAS)",
+    "doi": "doi.org/10.1073/pnas.2000222117",
+    "url": "https://www.pnas.org/doi/full/10.1073/pnas.2000222117",
+    "date": "2020-08-25",
+    "year": "2020",
+    "type": "Journal Article",
+    "featured": true,
+    "impact": 31,
+    "bibtex": "@article{fitz2020neuronal,\n  author = {Fitz, Hartmut and Uhlmann, Marvin and {van den Broek}, Dick and Duarte, Renato and Hagoort, Peter and Petersson, Karl Magnus},\n  title = {{Neuronal spike-rate adaptation supports working memory in language processing}},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2020},\n  volume = {117},\n  number = {34},\n  pages = {20881--20889},\n  doi = {10.1073/pnas.2000222117}\n}"
+  },
+  {
+    "title": "Passing the Message: Representation Transfer in Modular Balanced Networks",
+    "apa": "Zajzon, B., Mahmoudian, S., Morrison, A., & Duarte, R. (2019). Passing the message: Representation transfer in modular balanced networks. Frontiers in Computational Neuroscience, 13, 79. https://doi.org/10.3389/fncom.2019.00079",
+    "journal": "Frontiers in Computational Neuroscience",
+    "doi": "doi.org/10.3389/fncom.2019.00079",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2019.00079/full",
+    "date": "2019-12-05",
     "year": "2019",
     "type": "Journal Article",
     "featured": false,
-    "impact": 13
+    "impact": 8,
+    "bibtex": "@article{zajzon2019passing,\n  author = {Zajzon, Barna and Mahmoudian, Sepehr and Morrison, Abigail and Duarte, Renato},\n  title = {{Passing the message: Representation transfer in modular balanced networks}},\n  journal = {Frontiers in Computational Neuroscience},\n  year = {2019},\n  volume = {13},\n  pages = {79},\n  doi = {10.3389/fncom.2019.00079}\n}"
   },
   {
     "title": "Leveraging heterogeneity for neural computation with fading memory in layer 2/3 cortical microcircuits",
-    "apa": "Duarte, R., & Morrison, A. (2019). Leveraging heterogeneity for neural computation with fading memory in layer 2/3 cortical microcircuits. PLOS Computational Biology, 15(4), e1006781. https://doi.org/10.1371/journal.pcbi.1006781\n",
+    "apa": "Duarte, R., & Morrison, A. (2019). Leveraging heterogeneity for neural computation with fading memory in layer 2/3 cortical microcircuits. PLOS Computational Biology, 15(4), e1006781. https://doi.org/10.1371/journal.pcbi.1006781",
     "journal": "PLoS Computational Biology",
     "doi": "doi.org/10.1371/journal.pcbi.1006781",
     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006781",
@@ -201,11 +243,12 @@
     "year": "2019",
     "type": "Journal Article",
     "featured": true,
-    "impact": 26
+    "impact": 26,
+    "bibtex": "@article{duarte2019leveraging,\n  author = {Duarte, Renato and Morrison, Abigail},\n  title = {{Leveraging heterogeneity for neural computation with fading memory in layer 2/3 cortical microcircuits}},\n  journal = {PLOS Computational Biology},\n  year = {2019},\n  volume = {15},\n  number = {4},\n  pages = {e1006781},\n  doi = {10.1371/journal.pcbi.1006781}\n}"
   },
   {
     "title": "Encoding symbolic sequences with spiking neural reservoirs",
-    "apa": "Duarte, R., Uhlmann, M., van den Broek, D., Fitz, H., Petersson, K. M., & Morrison, A. (2018). Encoding symbolic sequences with spiking neural reservoirs. Proceedings of the International Joint Conference on Neural Networks, 2018-July, 1–8. https://doi.org/10.1109/IJCNN.2018.8489114",
+    "apa": "Duarte, R., Uhlmann, M., van den Broek, D., Fitz, H., Petersson, K. M., & Morrison, A. (2018). Encoding symbolic sequences with spiking neural reservoirs. 2018 International Joint Conference on Neural Networks (IJCNN), 1–8. https://doi.org/10.1109/IJCNN.2018.8489114",
     "journal": "Proceedings of the 2018 International Joint Conference on Neural Networks (IJCNN)",
     "doi": "doi.org/10.1109/IJCNN.2018.8489114",
     "url": "https://ieeexplore.ieee.org/document/8489114",
@@ -213,11 +256,12 @@
     "year": "2018",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 7
+    "impact": 7,
+    "bibtex": "@inproceedings{duarte2018encoding,\n  author = {Duarte, Renato and Uhlmann, Marvin and {van den Broek}, Dick and Fitz, Hartmut and Petersson, Karl Magnus and Morrison, Abigail},\n  title = {{Encoding symbolic sequences with spiking neural reservoirs}},\n  booktitle = {{2018 International Joint Conference on Neural Networks (IJCNN)}},\n  publisher = {IEEE},\n  year = {2018},\n  pages = {1--8},\n  doi = {10.1109/IJCNN.2018.8489114}\n}"
   },
   {
     "title": "Transferring State Representations in Hierarchical Spiking Neural Networks",
-    "apa": "Zajzon, B., Duarte, R., & Morrison, A. (2018). Transferring State Representations in Hierarchical Spiking Neural Networks. Proceedings of the International Joint Conference on Neural Networks, 2018-July, 1–9. https://doi.org/10.1109/IJCNN.2018.8489135",
+    "apa": "Zajzon, B., Duarte, R., & Morrison, A. (2018). Transferring state representations in hierarchical spiking neural networks. 2018 International Joint Conference on Neural Networks (IJCNN), 1–9. https://doi.org/10.1109/IJCNN.2018.8489135",
     "journal": "Proceedings of the 2018 International Joint Conference on Neural Networks (IJCNN)",
     "doi": "doi.org/10.1109/IJCNN.2018.8489135",
     "url": "https://ieeexplore.ieee.org/abstract/document/8489135",
@@ -225,11 +269,12 @@
     "year": "2018",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 6
+    "impact": 6,
+    "bibtex": "@inproceedings{zajzon2018transferring,\n  author = {Zajzon, Barna and Duarte, Renato and Morrison, Abigail},\n  title = {{Transferring state representations in hierarchical spiking neural networks}},\n  booktitle = {{2018 International Joint Conference on Neural Networks (IJCNN)}},\n  publisher = {IEEE},\n  year = {2018},\n  pages = {1--9},\n  doi = {10.1109/IJCNN.2018.8489135}\n}"
   },
   {
     "title": "State-dependent processing in Spiking Neural Networks",
-    "apa": "Duarte, R. (2018). State-dependent processing with Spiking Neural Networks [Doctoral dissertation]. Albert-Ludvigs Universitat Freiburg.",
+    "apa": "Duarte, R. (2018). State-dependent processing in spiking neural networks [Doctoral dissertation, Albert-Ludwigs-Universität Freiburg; University of Edinburgh]. http://hdl.handle.net/2128/19337",
     "journal": "PhD Thesis, Albert-Ludwigs University of Freiburg and University of Edinburgh",
     "doi": "",
     "url": "http://hdl.handle.net/2128/19337",
@@ -237,11 +282,12 @@
     "year": "2017",
     "type": "Thesis",
     "featured": false,
-    "impact": 0
+    "impact": 0,
+    "bibtex": "@phdthesis{duarte2018state,\n  author = {Duarte, Renato},\n  title = {{State-dependent processing in spiking neural networks}},\n  school = {Albert-Ludwigs-Universität Freiburg and University of Edinburgh},\n  year = {2018},\n  type = {Doctoral dissertation},\n  url = {http://hdl.handle.net/2128/19337}\n}"
   },
   {
     "title": "The best spike filter kernel is a neuron",
-    "apa": "",
+    "apa": "van den Broek, D., Uhlmann, M., Fitz, H., Duarte, R., Hagoort, P., & Petersson, K. M. (2017). The best spike filter kernel is a neuron. Conference on Cognitive Computational Neuroscience (CCN 2017). [Extended abstract]",
     "journal": "Extended abstract for Cognitive Computational Neuroscience (CCN 2017)",
     "doi": "",
     "url": "https://ccneuro.org/2017/abstracts/abstract_3000204.pdf",
@@ -249,11 +295,12 @@
     "year": "2017",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 7
+    "impact": 7,
+    "bibtex": "@inproceedings{vandenbroek2017best,\n  author = {{van den Broek}, Dick and Uhlmann, Marvin and Fitz, Hartmut and Duarte, Renato and Hagoort, Peter and Petersson, Karl Magnus},\n  title = {{The best spike filter kernel is a neuron}},\n  booktitle = {{Conference on Cognitive Computational Neuroscience (CCN 2017)}},\n  note = {Extended abstract},\n  year = {2017}\n}"
   },
   {
     "title": "Synaptic patterning and the timescales of cortical dynamics",
-    "apa": "Duarte, R., Seeholzer, A., Zilles, K., & Morrison, A. (2017). Synaptic patterning and the timescales of cortical dynamics. Current Opinion in Neurobiology, 43, 156–165. https://doi.org/10.1016/j.conb.2017.02.007\n",
+    "apa": "Duarte, R., Seeholzer, A., Zilles, K., & Morrison, A. (2017). Synaptic patterning and the timescales of cortical dynamics. Current Opinion in Neurobiology, 43, 156–165. https://doi.org/10.1016/j.conb.2017.02.007",
     "journal": "Current Opinion in Neurobiology",
     "doi": "doi.org/10.1016/j.conb.2017.02.007",
     "url": "https://www.sciencedirect.com/science/article/pii/S0959438817300545?via%3Dihub",
@@ -261,11 +308,12 @@
     "year": "2017",
     "type": "Review & Opinion",
     "featured": true,
-    "impact": 44
+    "impact": 44,
+    "bibtex": "@article{duarte2017synaptic,\n  author = {Duarte, Renato and Seeholzer, Alexander and Zilles, Karl and Morrison, Abigail},\n  title = {{Synaptic patterning and the timescales of cortical dynamics}},\n  journal = {Current Opinion in Neurobiology},\n  year = {2017},\n  volume = {43},\n  pages = {156--165},\n  doi = {10.1016/j.conb.2017.02.007}\n}"
   },
   {
     "title": "Closed loop interactions between spiking neural network and robotic simulators based on MUSIC and ROS",
-    "apa": "Weidel, P., Djurfeldt, M., Duarte, R., & Morrison, A. (2016). Closed loop interactions between spiking neural network and robotic simulators based on MUSIC and ROS. Frontiers in Neuroinformatics, 10(31), 1–19. https://doi.org/10.3389/fninf.2016.00031\n",
+    "apa": "Weidel, P., Djurfeldt, M., Duarte, R., & Morrison, A. (2016). Closed loop interactions between spiking neural network and robotic simulators based on MUSIC and ROS. Frontiers in Neuroinformatics, 10, 31. https://doi.org/10.3389/fninf.2016.00031",
     "journal": "Frontiers in Neuroinformatics",
     "doi": "doi.org/10.3389/fninf.2016.00031",
     "url": "https://www.frontiersin.org/articles/10.3389/fninf.2016.00031",
@@ -273,11 +321,12 @@
     "year": "2016",
     "type": "Journal Article",
     "featured": false,
-    "impact": 24
+    "impact": 24,
+    "bibtex": "@article{weidel2016closed,\n  author = {Weidel, Philipp and Djurfeldt, Mikael and Duarte, Renato and Morrison, Abigail},\n  title = {{Closed loop interactions between spiking neural network and robotic simulators based on MUSIC and ROS}},\n  journal = {Frontiers in Neuroinformatics},\n  year = {2016},\n  volume = {10},\n  pages = {31},\n  doi = {10.3389/fninf.2016.00031}\n}"
   },
   {
     "title": "Expansion and State-Dependent Variability along Sensory Processing Streams",
-    "apa": "Duarte, R. (2015). Expansion and State-Dependent Variability along Sensory Processing Streams. The Journal of Neuroscience, 35(19), 7315–7316. https://doi.org/10.1523/JNEUROSCI.0874-15.2015",
+    "apa": "Duarte, R. (2015). Expansion and state-dependent variability along sensory processing streams. The Journal of Neuroscience, 35(19), 7315–7316. https://doi.org/10.1523/JNEUROSCI.0874-15.2015",
     "journal": "The Journal of Neuroscience",
     "doi": "doi.org/10.1523/JNEUROSCI.0874-15.2015",
     "url": "https://www.jneurosci.org/content/35/19/7315",
@@ -285,11 +334,12 @@
     "year": "2015",
     "type": "Review & Opinion",
     "featured": false,
-    "impact": 4
+    "impact": 4,
+    "bibtex": "@article{duarte2015expansion,\n  author = {Duarte, Renato},\n  title = {{Expansion and state-dependent variability along sensory processing streams}},\n  journal = {The Journal of Neuroscience},\n  year = {2015},\n  volume = {35},\n  number = {19},\n  pages = {7315--7316},\n  doi = {10.1523/JNEUROSCI.0874-15.2015}\n}"
   },
   {
     "title": "Liquid computing on and off the edge of chaos with a striatal microcircuit",
-    "apa": "Toledo-Suárez, C., Duarte, R., & Morrison, A. (2014). Liquid computing on and off the edge of chaos with a striatal microcircuit. Frontiers in Computational Neuroscience, 8(November), 130. https://doi.org/10.3389/fncom.2014.00130",
+    "apa": "Toledo-Suárez, C., Duarte, R., & Morrison, A. (2014). Liquid computing on and off the edge of chaos with a striatal microcircuit. Frontiers in Computational Neuroscience, 8, 130. https://doi.org/10.3389/fncom.2014.00130",
     "journal": "Frontiers in Computational Neuroscience",
     "doi": "doi.org/10.3389/fncom.2014.00130",
     "url": "https://www.frontiersin.org/articles/10.3389/fncom.2014.00130",
@@ -297,11 +347,12 @@
     "year": "2014",
     "type": "Journal Article",
     "featured": false,
-    "impact": 11
+    "impact": 11,
+    "bibtex": "@article{toledosuarez2014liquid,\n  author = {Toledo-Suárez, Carlos and Duarte, Renato and Morrison, Abigail},\n  title = {{Liquid computing on and off the edge of chaos with a striatal microcircuit}},\n  journal = {Frontiers in Computational Neuroscience},\n  year = {2014},\n  volume = {8},\n  pages = {130},\n  doi = {10.3389/fncom.2014.00130}\n}"
   },
   {
     "title": "Dynamic stability of sequential stimulus representations in adapting neuronal networks",
-    "apa": "Duarte, R. C. F., & Morrison, A. (2014). Dynamic stability of sequential stimulus representations in adapting neuronal networks. Frontiers in Computational Neuroscience, 8(October), 124. https://doi.org/10.3389/fncom.2014.00124",
+    "apa": "Duarte, R., & Morrison, A. (2014). Dynamic stability of sequential stimulus representations in adapting neuronal networks. Frontiers in Computational Neuroscience, 8, 124. https://doi.org/10.3389/fncom.2014.00124",
     "journal": "Frontiers in Computational Neuroscience",
     "doi": "doi.org/10.3389/fncom.2014.00124",
     "url": "https://www.frontiersin.org/articles/10.3389/fncom.2014.00124",
@@ -309,11 +360,12 @@
     "year": "2014",
     "type": "Journal Article",
     "featured": true,
-    "impact": 29
+    "impact": 29,
+    "bibtex": "@article{duarte2014dynamic,\n  author = {Duarte, Renato and Morrison, Abigail},\n  title = {{Dynamic stability of sequential stimulus representations in adapting neuronal networks}},\n  journal = {Frontiers in Computational Neuroscience},\n  year = {2014},\n  volume = {8},\n  pages = {124},\n  doi = {10.3389/fncom.2014.00124}\n}"
   },
   {
     "title": "Self-Organized Artificial Grammar Learning in Spiking Neural Networks",
-    "apa": "Duarte, R., Seriès, P., & Morrison, A. (2014). Self-Organized Artificial Grammar Learning in Spiking Neural Networks. In P. Bello, M. Guarini, M. McShane, & B. Scassellati (Eds.), Proceedings of the Annual Meeting of the Cognitive Science Society (Vol. 36, Issue 36, pp. 427–432). Cognitive Science Society. https://escholarship.org/uc/item/75j1b2t0",
+    "apa": "Duarte, R., Seriès, P., & Morrison, A. (2014). Self-organized artificial grammar learning in spiking neural networks. In P. Bello, M. Guarini, M. McShane, & B. Scassellati (Eds.), Proceedings of the 36th Annual Conference of the Cognitive Science Society (pp. 427–432). Cognitive Science Society. https://escholarship.org/uc/item/75j1b2t0",
     "journal": "Proceedings of the 36th Annual Conference of the Cognitive Science Society",
     "doi": "",
     "url": "https://escholarship.org/uc/item/75j1b2t0",
@@ -321,11 +373,12 @@
     "year": "2014",
     "type": "Conference Paper",
     "featured": false,
-    "impact": 11
+    "impact": 11,
+    "bibtex": "@inproceedings{duarte2014selforganized,\n  author = {Duarte, Renato and Seriès, Peggy and Morrison, Abigail},\n  title = {{Self-organized artificial grammar learning in spiking neural networks}},\n  editor = {Bello, Paul and Guarini, Marcello and McShane, Marjorie and Scassellati, Brian},\n  booktitle = {{Proceedings of the 36th Annual Conference of the Cognitive Science Society}},\n  publisher = {Cognitive Science Society},\n  year = {2014},\n  pages = {427--432},\n  url = {https://escholarship.org/uc/item/75j1b2t0}\n}"
   },
   {
     "title": "Self-organized sequence processing in recurrent neural networks with multiple interacting plasticity mechanisms",
-    "apa": "Duarte, R. (2011). Self-organized sequence processing in recurrent neural networks with multiple interacting plasticity mechanisms [University of Algarve]. http://sapientia.ualg.pt/handle/10400.1/3786\n",
+    "apa": "Duarte, R. (2011). Self-organized sequence processing in recurrent neural networks with multiple interacting plasticity mechanisms [Master's thesis, University of Algarve]. http://sapientia.ualg.pt/handle/10400.1/3786",
     "journal": "MSc Thesis, Faculty of Human and Social Sciences, University of Algarve",
     "doi": "",
     "url": "http://hdl.handle.net/10400.1/3786",
@@ -333,6 +386,7 @@
     "year": "2011",
     "type": "Thesis",
     "featured": false,
-    "impact": 1
+    "impact": 1,
+    "bibtex": "@mastersthesis{duarte2011selforganized,\n  author = {Duarte, Renato},\n  title = {{Self-organized sequence processing in recurrent neural networks with multiple interacting plasticity mechanisms}},\n  school = {University of Algarve},\n  year = {2011},\n  type = {Master's thesis},\n  url = {http://sapientia.ualg.pt/handle/10400.1/3786}\n}"
   }
 ]

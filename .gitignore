@@ -1,0 +1,11 @@
+__pycache__/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/secrets/
+credentials.json
+*.key
+*.pem
+secrets/

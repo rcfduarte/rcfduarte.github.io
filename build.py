@@ -23,6 +23,7 @@ import html
 import json
 import re
 import sys
+import time
 from datetime import date
 from pathlib import Path
 
@@ -43,10 +44,14 @@ def nocodb_get(path: str, params: dict | None = None) -> dict:
         url, token = cfg["url"].rstrip("/"), cfg["api_token"]
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         sys.exit(f"ERROR: {NOCODB_SECRETS} needs url and api_token")
-    try:
-        resp = requests.get(url + path, headers={"xc-token": token}, params=params, timeout=30)
-    except requests.RequestException as e:
-        sys.exit(f"ERROR: NocoDB unreachable: {type(e).__name__}")
+    for attempt in range(4):  # the tailnet drops a connection now and then
+        try:
+            resp = requests.get(url + path, headers={"xc-token": token}, params=params, timeout=30)
+            break
+        except requests.RequestException as e:
+            if attempt == 3:
+                sys.exit(f"ERROR: NocoDB unreachable: {type(e).__name__}")
+            time.sleep(2 * (attempt + 1))
     if resp.status_code != 200:
         sys.exit(f"ERROR: NocoDB GET {path} answered HTTP {resp.status_code}")
     return resp.json()
@@ -89,7 +94,7 @@ def sync_from_nocodb():
     # Published papers marked public and approved for the web (the Published checkbox)
     pubs = []
     for f in all_records:
-        if f.get("Status") == "Published" and f.get("Public?") and f.get("Published"):
+        if f.get("Status") in ("Published", "Accepted") and f.get("Public?") and f.get("Published"):
             pubs.append({
                 "title": f.get("Title") or "",
                 "apa": f.get("APA-style Reference") or "",
@@ -101,6 +106,7 @@ def sync_from_nocodb():
                 "type": f.get("Type") or "",
                 "featured": bool(f.get("Featured")),
                 "impact": f.get("Impact") or 0,
+                "bibtex": (f.get("BibTeX") or "").strip(),
             })
 
     (DATA_DIR / "publications.json").write_text(
@@ -130,6 +136,146 @@ def sync_profile():
             profile["metrics"]["last_updated"] = f.get("Checked on") or ""
     path.write_text(json.dumps(profile, indent=2, ensure_ascii=False) + "\n")
     print(f"Fetched Career ({len(career)} entries) and Profile")
+
+
+def slugify(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def years(starts: list[str]) -> str:
+    ys = sorted({int(d[:4]) for d in starts if d})
+    return "" if not ys else str(ys[0]) if ys[0] == ys[-1] else f"{ys[0]}–{ys[-1]}"
+
+
+def sync_sections():
+    """About, Research, Skills, Software and Teaching -> data/sections.json.
+
+    Each section follows a rule, so that it stays about current work:
+    research    themes that are public, have a summary and High or Very High priority;
+                projects with Status "In progress" and Type "Research"
+    skills      rows with Current ticked
+    software    rows with "On profile page" ticked; older libraries led by RD become one line
+    teaching    rows with "On profile page" ticked, years counted from the matching Events, newest first
+    """
+    text = {f["Name"]: f.get("Text") or "" for f in fetch_nocodb_table("Page Texts")}
+    rank = {"Very High": 0, "High": 1}
+    themes = [f for f in fetch_nocodb_table("Themes") if f.get("Public") and f.get("Published")
+              and f.get("Summary") and f.get("Priority") in rank]
+    themes.sort(key=lambda f: (rank[f["Priority"]], f["Id"]))
+    projects = [f["Title"].strip() for f in fetch_nocodb_table("Projects")
+                if f.get("Status") == "In progress" and f.get("Type") == "Research" and f.get("Published")]
+    skills: dict[str, list[str]] = {}
+    for f in sorted(fetch_nocodb_table("Skills"), key=lambda f: f.get("Order") or 0):
+        if f.get("Current"):
+            skills.setdefault(f["Group"], []).append(f["Name"])
+    software = [f for f in fetch_nocodb_table("Software") if f.get("Status") == "Public" and f.get("Published")]
+    shown = sorted((f for f in software if f.get("On profile page")),
+                   key=lambda f: (f.get("Page badge") != "active", "".join(chr(255 - ord(c)) for c in f.get("Publication Date") or "")))
+    earlier = [f for f in software if f.get("Type") == "Library" and not f.get("On profile page")]
+    events = fetch_nocodb_table("Events")
+    teaching = []
+    for f in fetch_nocodb_table("Teaching"):
+        span = f.get("Fixed years") or ""
+        if f.get("Event name contains"):
+            names = [n.strip().lower() for n in f["Event name contains"].split("|")]
+            span = years([e.get("Start Date") for e in events if e.get("Status") != "Upcoming"
+                          and any(n in (e.get("Name") or "").lower() for n in names)
+                          and set((e.get("Role") or "").split(",")) & {"Lecturer", "Guest Lecturer", "Organizer", "Tutor"}])
+        if f.get("On profile page"):
+            if not span:
+                sys.exit(f"ERROR: Teaching row {f['Course']!r} matches no event and has no fixed years")
+            teaching.append({"course": f["Course"], "programme": f.get("Programme") or "", "kind": f["Kind"], "years": span,
+                             "highlight": f.get("Highlight") or "", "url": f.get("URL") or ""})
+    teaching.sort(key=lambda r: r["years"][-4:], reverse=True)
+    known = [n.strip().lower() for f in fetch_nocodb_table("Teaching") for n in (f.get("Event name contains") or "").split("|") if n.strip()]
+    for e in events:  # a new course that no Teaching row covers should be noticed, not lost
+        if e.get("Type") == "Course" and (e.get("Start Date") or "") >= "2024" and not any(n in e["Name"].lower() for n in known):
+            print(f"NOTE: course without a Teaching row: {e['Name']}", file=sys.stderr)
+    out = {
+        "about": text.get("About", ""), "research_intro": text.get("Research intro", ""),
+        "themes": [{"name": f["Name"].strip(), "summary": f["Summary"].strip(), "tags": [k for k in (f.get("Keywords") or "").split(",") if k]}
+                   for f in themes],
+        "projects": projects, "skills": skills,
+        "software": [{"name": re.sub(r"\s+\d+(\.\d+)+$", "", f["Name"].split(":")[0]), "badge": f.get("Page badge") or "",
+                      "summary": f.get("Page summary") or "", "url": f.get("Repository") or "", "doi": f.get("doi") or ""} for f in shown],
+        "earlier": [{"name": f["Name"], "url": f.get("doi") or f.get("Repository")} for f in earlier],
+        "teaching": teaching,
+    }
+    empty = [k for k, v in out.items() if not v and k != "earlier"]
+    if empty:
+        sys.exit(f"ERROR: nothing to show for {empty}; nothing written")
+    (DATA_DIR / "sections.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
+    print("Fetched sections: " + ", ".join(f"{k} {len(v)}" for k, v in out.items() if isinstance(v, list | dict)))
+
+
+TAGS = {"SNN": "Spiking Networks", "AGL": "Artificial Grammar Learning", "sequence-learning": "Sequence Learning"}
+
+
+def inline(md: str) -> str:
+    """Markdown emphasis and links to HTML; everything else is escaped."""
+    out = html.escape(md, quote=False)
+    out = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda m: f'<a href="{m[2].replace(chr(34), "%22")}">{m[1]}</a>', out)
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", out)
+
+
+def fill_sections(content: str, d: dict) -> str:
+    esc = lambda x: html.escape(x, quote=True)
+    content = fill(content, "ABOUT", "\n\n".join(f"                        <p>{inline(p)}</p>" for p in d["about"].split("\n\n")))
+    cards = [f"""                    <div class="research-line">
+                        <h3><a href="https://comp-neuro.org/research/{slugify(t["name"])}/">{esc(t["name"])}</a></h3>
+                        <p>{inline(t["summary"])}</p>
+                        <div class="research-tags">
+                            {"".join(f"<span>{esc(TAGS.get(k) or k.replace('-', ' ').title())}</span>" for k in t["tags"])}
+                        </div>
+                    </div>""" for t in d["themes"]]
+    content = fill(content, "RESEARCH", f"""                <p class="section-subtitle">{inline(d["research_intro"])}</p>
+
+                <div class="research-lines">
+{chr(10).join(cards)}
+                </div>
+                <p class="software-more">Active projects: {"; ".join(esc(p) for p in d["projects"])}.</p>""")
+    content = fill(content, "SKILLS", "\n".join(f"""                    <div class="skill-card">
+                        <h3>{esc(g)}</h3>
+                        <div class="skill-tags">
+                            {"".join(f"<span>{esc(x)}</span>" for x in xs)}
+                        </div>
+                    </div>""" for g, xs in d["skills"].items()))
+    soft = []
+    for x in d["software"]:
+        links = [f'<a href="{esc(x["url"])}">{esc(re.sub(r"^https?://", "", x["url"]))}</a>'] if x["url"] else []
+        if x["doi"]:
+            links.append(f'<a href="{esc(normalize_doi_url(x["doi"]))}">doi</a>')
+        soft.append(f"""                    <div class="software-item">
+                        <div class="software-header">
+                            <h3><a href="{esc(x["url"])}">{esc(x["name"])}</a></h3>
+                            <span class="software-status status-{"active" if x["badge"] == "active" else "dev"}">{esc(x["badge"])}</span>
+                        </div>
+                        <p class="software-desc">{inline(x["summary"])}</p>
+                        <div class="software-meta">
+                            {" &middot; ".join(links)}
+                        </div>
+                    </div>""")
+    early = ", ".join(f'<a href="{esc(normalize_doi_url(x["url"]))}">{esc(x["name"])}</a>' for x in d["earlier"])
+    content = fill(content, "SOFTWARE", f"""                <div class="software-grid">
+{chr(10).join(soft)}
+                </div>""" + (f'\n                <p class="software-more">Earlier: {early}.</p>' if early else ""))
+    groups = []
+    for kind in dict.fromkeys(r["kind"] for r in sorted(d["teaching"], key=lambda r: not r["kind"].startswith("Course"))):
+        rows = []
+        for r in (r for r in d["teaching"] if r["kind"] == kind):
+            name = f'<a href="{esc(r["url"])}">{esc(r["course"])}</a>' if r["url"] else esc(r["course"])
+            more = f'\n                                <span class="teaching-highlight">{esc(r["highlight"])}</span>' if r["highlight"] else ""
+            rows.append(f"""                            <div class="teaching-item">
+                                <span class="teaching-course">{name}</span>
+                                <span class="teaching-meta">{esc(r["programme"])} &middot; {r["years"]}</span>{more}
+                            </div>""")
+        groups.append(f"""                    <div class="teaching-group">
+                        <h3>{esc(kind)}</h3>
+                        <div class="teaching-items">
+{chr(10).join(rows)}
+                        </div>
+                    </div>""")
+    return fill(content, "TEACHING", "\n".join(groups))
 
 
 def make_career_html(career: list[dict]) -> str:
@@ -323,6 +469,12 @@ def rebuild_index(pubs: list[dict]):
         career = DATA_DIR / "career.json"
         if career.exists():
             new_content = fill(new_content, "CAREER", make_career_html(json.loads(career.read_text())))
+        sections = DATA_DIR / "sections.json"
+        if sections.exists():
+            new_content = fill_sections(new_content, json.loads(sections.read_text()))
+        bibs = [p["bibtex"] for p in pubs if p.get("bibtex")]
+        if bibs:
+            (ROOT / "publications.bib").write_text("\n\n".join(bibs) + "\n")
         # Update profile metrics
         new_content = update_profile_metrics(new_content)
 
@@ -384,6 +536,7 @@ if __name__ == "__main__":
     elif args.sync:
         pubs = sync_from_nocodb()
         sync_profile()
+        sync_sections()
         rebuild_index(pubs)
         update_sitemap()
     elif args.rebuild:

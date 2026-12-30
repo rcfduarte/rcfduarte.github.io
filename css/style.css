@@ -328,6 +328,10 @@ body {
     margin-bottom: 0.6rem;
 }
 
+.research-line h3 a {
+    color: inherit;
+}
+
 .research-line p {
     font-size: 0.9rem;
     color: var(--color-text-secondary);
@@ -1016,4 +1020,8 @@ body {
     .all-pubs[open] { break-inside: avoid; }
     .timeline::before { background: #ccc; }
     .timeline-marker { background: #666; box-shadow: 0 0 0 2px #666; }
+}
+
+.teaching-course a {
+    color: inherit;
 }

@@ -23,7 +23,7 @@
 
     <link rel="canonical" href="https://rcfduarte.github.io/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="css/style.css?v=20260302">
+    <link rel="stylesheet" href="css/style.css?v=20261230">
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -112,7 +112,7 @@
         "https://github.com/CNNC-Lab",
         "https://groundedneuro.substack.com",
         "https://comp-neuro.org",
-        "https://www.semanticscholar.org/author/Renato-Duarte/2698974"
+        "https://www.semanticscholar.org/author/Renato-Duarte/34947306"
       ],
       "worksFor": {
         "@type": "ResearchOrganization",
@@ -199,11 +199,13 @@
                 <h2 class="section-title">About</h2>
                 <div class="about-grid">
                     <div class="about-text">
-                        <p>I study <em>how the brain computes the mind</em>. My research combines mathematical modeling, biophysics, and dynamical systems theory to build mechanistic models of cortical circuits&mdash;from molecular and synaptic processes through dendritic integration and network dynamics to cognitive function. I argue for an integrative approach where biological constraints at every level guide computational models, establishing causal links between biophysical mechanisms and neural computation. I lead the <a href="https://comp-neuro.org">Computational Neuroscience &amp; Neural Computation</a> group at the Center for Neuroscience and Cell Biology, University of Coimbra.</p>
+<!-- ABOUT_START -->
+                        <p>I study <em>how the brain computes the mind</em>. My research combines mathematical modeling, biophysics, and dynamical systems theory to build mechanistic models of cortical circuits—from molecular and synaptic processes through dendritic integration and network dynamics to cognitive function. I argue for an integrative approach where biological constraints at every level guide computational models, establishing causal links between biophysical mechanisms and neural computation. I lead the <a href="https://comp-neuro.org">Computational Neuroscience &amp; Neural Computation</a> group at the Center for Neuroscience and Cell Biology, University of Coimbra.</p>
 
-                        <p>I design and implement large-scale spiking neural network simulations, develop custom analysis and benchmarking tools, and build research software for the computational neuroscience community. I work daily with Python, PyTorch, JAX, and the NEST simulator, and have led computing projects on high-performance infrastructure at the J&uuml;lich Supercomputing Centre and, more recently, at the <a href="https://rnca.fccn.pt/en/incd/">Portuguese National Advanced Computing Infrastructure</a>. My technical work spans biophysical modeling, machine learning and AI, dynamical systems analysis, and scientific software engineering.</p>
+                        <p>I design and implement large-scale spiking neural network simulations, develop custom analysis and benchmarking tools, and build research software for the computational neuroscience community. I work daily with Python, PyTorch, JAX, and the NEST simulator, and have led computing projects on high-performance infrastructure at the Jülich Supercomputing Centre and, more recently, at the <a href="https://rnca.fccn.pt/en/incd/">Portuguese National Advanced Computing Infrastructure</a>. My technical work spans biophysical modeling, machine learning and AI, dynamical systems analysis, and scientific software engineering.</p>
 
-                        <p>Before establishing my group in Coimbra, I held a tenured Assistant Professorship in Cognitive Artificial Intelligence at Radboud University, worked as a postdoctoral fellow at the Forschungszentrum J&uuml;lich, and completed a joint PhD across the University of Freiburg and the University of Edinburgh through the Erasmus Mundus EuroSPIN programme (summa cum laude). I write about neuroscience and AI-augmented research at <a href="https://groundedneuro.substack.com">Grounded Neuro</a>.</p>
+                        <p>Before establishing my group in Coimbra, I held a tenured Assistant Professorship in Cognitive Artificial Intelligence at Radboud University, worked as a postdoctoral fellow at the Forschungszentrum Jülich, and completed a joint PhD across the University of Freiburg and the University of Edinburgh through the Erasmus Mundus EuroSPIN programme (summa cum laude). I write about neuroscience and AI-augmented research at <a href="https://groundedneuro.substack.com">Grounded Neuro</a>.</p>
+<!-- ABOUT_END -->
                     </div>
                     <aside class="about-sidebar">
                         <div class="sidebar-item">
@@ -235,45 +237,41 @@
         <section id="research" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">Research</h2>
+<!-- RESEARCH_START -->
                 <p class="section-subtitle">My research programme bridges cognition and biophysics through computational modeling, unified by dynamical systems theory and a commitment to biological plausibility.</p>
 
                 <div class="research-lines">
                     <div class="research-line">
-                        <h3>Sequential Computation &amp; Cognition</h3>
-                        <p>How do cortical circuits acquire, represent, and generalize sequential rules? I investigate the neural substrates of temporal structure processing, working memory, and compositional generalization&mdash;from sensorimotor coordination to language. This line uses spiking neural networks, reservoir computing, and formal language tasks to study domain-general cortical computation.</p>
+                        <h3><a href="https://comp-neuro.org/research/compartmentalized-learning/">Compartmentalized learning</a></h3>
+                        <p>The calcium that enters a dendritic spine sets whether and how plasticity is induced, and the signalling it triggers is thought to be shared with neighbouring synapses. I build biophysical models, constrained by published dendritic and plasticity recordings, to ask which synapses change, how excitation and inhibition stay balanced in each compartment, and how a cell keeps its operating point while it learns.</p>
                         <div class="research-tags">
-                            <span>Sequential Rule Learning</span>
-                            <span>Working Memory</span>
-                            <span>Compositionality</span>
-                            <span>Temporal Integration</span>
-                            <span>Spiking Neural Networks</span>
+                            <span>Plasticity</span><span>Synapse</span><span>Biophysics</span><span>Homeostasis</span><span>Learning</span>
                         </div>
                     </div>
-
                     <div class="research-line">
-                        <h3>Biophysical Mechanisms &amp; Microcircuits</h3>
-                        <p>Learning emerges from coupled electrochemical processes spanning multiple spatial and temporal scales. I build models of heterosynaptic plasticity, dendritic nonlinearities, and canonical cortical microcircuits&mdash;grounded in molecular biology and electrophysiology&mdash;to explain how local synaptic and cellular mechanisms give rise to circuit-level computation and adaptive behavior.</p>
+                        <h3><a href="https://comp-neuro.org/research/biophysical-digital-twins/">Biophysical digital twins</a></h3>
+                        <p>A digital twin is a model fitted to one individual system, such as a patient, a culture or a tissue sample, that predicts the effect of interventions on that same system. I aim to build twins as a family of models, from recurrent networks and neural ODEs to spiking cortical circuits with explicit cell types.</p>
                         <div class="research-tags">
-                            <span>Heterosynaptic Plasticity</span>
-                            <span>Dendritic Computation</span>
-                            <span>Cortical Microcircuits</span>
-                            <span>E/I Balance</span>
-                            <span>Chemoarchitecture</span>
+                            <span>Biophysics</span><span>Microcircuit</span><span>Population</span><span>Dynamics</span>
                         </div>
                     </div>
-
                     <div class="research-line">
-                        <h3>Dynamical Systems &amp; NeuroAI</h3>
-                        <p>Transient dynamics, metastability, and attractor landscapes are the computational primitives of recurrent neural circuits. I use dynamical systems analysis, reservoir computing theory, and biologically-constrained machine learning to characterize neural computation and to build brain-inspired AI architectures&mdash;bridging neuroscience and modern deep learning.</p>
+                        <h3><a href="https://comp-neuro.org/research/learning-from-local-signals-algorithms-and-theory/">Learning from local signals: algorithms and theory</a></h3>
+                        <p>Brains learn without a separate backward pass. I study learning rules that use only what a synapse can access: its own activity, its local chemistry and a diffuse signal such as reward. On the theory side, I ask what coupled molecular plasticity actually optimises.</p>
                         <div class="research-tags">
-                            <span>Dynamical Systems</span>
-                            <span>Transient Dynamics</span>
-                            <span>Reservoir Computing</span>
-                            <span>Biophysical Digital Twins</span>
-                            <span>Neuromorphic Computing</span>
+                            <span>Learning</span><span>Plasticity</span><span>Spiking Networks</span><span>Computation</span>
+                        </div>
+                    </div>
+                    <div class="research-line">
+                        <h3><a href="https://comp-neuro.org/research/learning-the-structure-of-sequences/">Learning the structure of sequences</a></h3>
+                        <p>Language, movement and decision-making all rely on the structure of event sequences. I ask how receptor composition, calcium, plasticity and long-range input shape what a circuit can learn about that structure, and co-develop SymSeqBench to make such comparisons reproducible.</p>
+                        <div class="research-tags">
+                            <span>Sequence Learning</span><span>Compositionality</span><span>Artificial Grammar Learning</span><span>Learning</span><span>Computation</span>
                         </div>
                     </div>
                 </div>
+                <p class="software-more">Active projects: Biophysical bases of sequence learning; Compartmentalized heterosynaptic plasticity; Adaptive Homeostasis; Modeling Pathological and Physiological Neural Processes of Visual Attention in Epilepsy.</p>
+<!-- RESEARCH_END -->
             </div>
         </section>
 
@@ -337,22 +335,23 @@
             <div class="container">
                 <h2 class="section-title">Skills</h2>
                 <div class="skills-grid">
+<!-- SKILLS_START -->
                     <div class="skill-card">
                         <h3>Simulation &amp; Biophysical Modeling</h3>
                         <div class="skill-tags">
-                            <span>NEST</span><span>Arbor</span><span>Brian2</span><span>Spiking Networks</span><span>Multi-compartment Models</span><span>Conductance-based Synapses</span><span>Mean-field Models</span>
+                            <span>NEST</span><span>NESTML</span><span>Arbor</span><span>NEURON</span><span>Multi-compartment Models</span><span>Spiking Networks</span><span>Conductance-based Synapses</span><span>Calcium-based Plasticity Models</span>
                         </div>
                     </div>
                     <div class="skill-card">
                         <h3>Machine Learning &amp; NeuroAI</h3>
                         <div class="skill-tags">
-                            <span>PyTorch</span><span>JAX</span><span>TensorFlow</span><span>scikit-learn</span><span>Deep Learning</span><span>RNNs</span><span>Reinforcement Learning</span><span>Neural ODEs</span><span>Brain-inspired Computing</span>
+                            <span>JAX</span><span>PyTorch</span><span>RNNs</span><span>Neural ODEs</span><span>Local Learning Rules</span><span>Reinforcement Learning</span><span>Brain-inspired Computing</span>
                         </div>
                     </div>
                     <div class="skill-card">
-                        <h3>Scientific Computing &amp; HPC</h3>
+                        <h3>Model Fitting &amp; Validation</h3>
                         <div class="skill-tags">
-                            <span>Python</span><span>C++</span><span>NumPy</span><span>SciPy</span><span>SLURM</span><span>OpenMP</span><span>MPI</span><span>HPC Clusters</span>
+                            <span>Differentiable Simulation</span><span>Bayesian Optimization</span><span>Optuna</span><span>Benchmarking Against Recordings</span><span>Ablation Studies</span>
                         </div>
                     </div>
                     <div class="skill-card">
@@ -362,17 +361,18 @@
                         </div>
                     </div>
                     <div class="skill-card">
-                        <h3>Data Analysis &amp; Signal Processing</h3>
+                        <h3>Scientific Computing &amp; HPC</h3>
                         <div class="skill-tags">
-                            <span>Electrophysiology</span><span>Population Dynamics</span><span>Statistical Modeling</span><span>Manifold Learning</span><span>MEA Analysis</span><span>Basic Multi-Omics Analysis</span>
+                            <span>Python</span><span>C++</span><span>NumPy</span><span>SciPy</span><span>Numba</span><span>SLURM</span><span>MPI</span><span>OpenMP</span><span>HPC Clusters</span>
                         </div>
                     </div>
                     <div class="skill-card">
-                        <h3>Software Engineering</h3>
+                        <h3>Data Analysis &amp; Research Software</h3>
                         <div class="skill-tags">
-                            <span>Git</span><span>CI/CD</span><span>VS Code Extensions</span><span>Docker</span><span>Open Source</span><span>Reproducible Research</span><span>FAIR Principles</span>
+                            <span>Population Dynamics</span><span>Manifold Learning</span><span>MEA Analysis</span><span>Symbolic Sequence Analysis</span><span>Git</span><span>CI/CD</span><span>Reproducible Workflows</span><span>Open Source</span>
                         </div>
                     </div>
+<!-- SKILLS_END -->
                 </div>
             </div>
         </section>
@@ -382,25 +382,36 @@
             <div class="container">
                 <h2 class="section-title">Open Source Software</h2>
                 <p class="section-subtitle">Research tools and contributions to community infrastructure.</p>
+<!-- SOFTWARE_START -->
                 <div class="software-grid">
                     <div class="software-item">
                         <div class="software-header">
-                            <h3><a href="https://github.com/rcfduarte/func-neurarch">FNA</a></h3>
+                            <h3><a href="https://github.com/CNNC-Lab/paper-template">paper-template</a></h3>
                             <span class="software-status status-active">active</span>
                         </div>
-                        <p class="software-desc">Functional Neural Architectures &mdash; a Python framework for benchmarking neural circuits across abstraction levels, from rate networks to biophysically detailed spiking models.</p>
+                        <p class="software-desc">A portable LaTeX template that takes a manuscript from draft through review to the camera-ready version.</p>
                         <div class="software-meta">
-                            <a href="https://github.com/rcfduarte/func-neurarch">github.com/rcfduarte/func-neurarch</a> &middot; <a href="https://doi.org/10.5281/zenodo.3375620">zenodo</a>
+                            <a href="https://github.com/CNNC-Lab/paper-template">github.com/CNNC-Lab/paper-template</a>
                         </div>
                     </div>
                     <div class="software-item">
                         <div class="software-header">
-                            <h3><a href="https://github.com/rcfduarte/nmsat">NMSAT</a></h3>
-                            <span class="software-status status-archive">archived</span>
+                            <h3><a href="https://github.com/CNNC-Lab/labflow">labflow</a></h3>
+                            <span class="software-status status-active">active</span>
                         </div>
-                        <p class="software-desc">Neural Microcircuit Simulation and Analysis Toolkit &mdash; a high-level wrapper for reproducible simulation and analysis of spiking neural microcircuits at scale.</p>
+                        <p class="software-desc">A workflow manager for reproducible experiments and transparent SLURM submission on HPC systems.</p>
                         <div class="software-meta">
-                            <a href="https://github.com/rcfduarte/nmsat">github.com/rcfduarte/nmsat</a> &middot; <a href="https://doi.org/10.5281/zenodo.594850">zenodo</a>
+                            <a href="https://github.com/CNNC-Lab/labflow">github.com/CNNC-Lab/labflow</a>
+                        </div>
+                    </div>
+                    <div class="software-item">
+                        <div class="software-header">
+                            <h3><a href="https://github.com/symseqbench/SymSeq">SymSeq</a></h3>
+                            <span class="software-status status-active">active</span>
+                        </div>
+                        <p class="software-desc">A Python library to define, generate and analyse symbolic sequences, the core of the SymSeqBench framework for rule-based sequence learning.</p>
+                        <div class="software-meta">
+                            <a href="https://github.com/symseqbench/SymSeq">github.com/symseqbench/SymSeq</a>
                         </div>
                     </div>
                     <div class="software-item">
@@ -410,20 +421,32 @@
                         </div>
                         <p class="software-desc">A Python library for multi-electrode array data analysis with a focus on neural population dynamics, manifold learning, and latent state-space analysis.</p>
                         <div class="software-meta">
-                            <a href="https://github.com/CNNC-Lab/mea-flow">github.com/CNNC-Lab/mea-flow</a> &middot; <a href="https://doi.org/10.5281/zenodo.18101938">zenodo</a>
+                            <a href="https://github.com/CNNC-Lab/mea-flow">github.com/CNNC-Lab/mea-flow</a> &middot; <a href="https://doi.org/10.5281/zenodo.18101939">doi</a>
                         </div>
                     </div>
                     <div class="software-item">
                         <div class="software-header">
-                            <h3><a href="https://github.com/nest/nest-simulator">NEST Simulator</a></h3>
-                            <span class="software-status status-active">contributor</span>
+                            <h3><a href="https://zenodo.org/records/4740083">NESTML</a></h3>
+                            <span class="software-status status-dev">contributor</span>
                         </div>
-                        <p class="software-desc">Core contributions to the NEST simulator ecosystem, including neuron and synapse model implementations, and co-authorship of NESTML code generation tools.</p>
+                        <p class="software-desc">Co-author of the language and code generator for neuron and synapse models in NEST.</p>
                         <div class="software-meta">
-                            <a href="https://github.com/nest/nest-simulator">nest-simulator.org</a> &middot; <a href="https://github.com/nest/nestml">NESTML</a>
+                            <a href="https://zenodo.org/records/4740083">zenodo.org/records/4740083</a> &middot; <a href="https://doi.org/10.5281/zenodo.4740082">doi</a>
+                        </div>
+                    </div>
+                    <div class="software-item">
+                        <div class="software-header">
+                            <h3><a href="https://zenodo.org/records/32969">NEST</a></h3>
+                            <span class="software-status status-dev">contributor</span>
+                        </div>
+                        <p class="software-desc">Contributions to the NEST simulator ecosystem, including neuron and synapse model implementations.</p>
+                        <div class="software-meta">
+                            <a href="https://zenodo.org/records/32969">zenodo.org/records/32969</a> &middot; <a href="https://doi.org/10.5281/zenodo.32969">doi</a>
                         </div>
                     </div>
                 </div>
+                <p class="software-more">Earlier: <a href="https://doi.org/10.5281/zenodo.594850">Neural Microcircuit Simulation and Analysis Toolkit (NMSAT)</a>, <a href="https://doi.org/10.5281/zenodo.5648150">FNA: Functional Neural Architectures</a>.</p>
+<!-- SOFTWARE_END -->
                 <p class="software-more">More projects at <a href="https://github.com/rcfduarte">github.com/rcfduarte</a> and <a href="https://github.com/CNNC-Lab">github.com/CNNC-Lab</a>.</p>
             </div>
         </section>
@@ -433,31 +456,32 @@
             <div class="container">
                 <h2 class="section-title">Teaching</h2>
                 <div class="teaching-grid">
+<!-- TEACHING_START -->
                     <div class="teaching-group">
                         <h3>Course Design &amp; Coordination</h3>
                         <div class="teaching-items">
                             <div class="teaching-item">
+                                <span class="teaching-course"><a href="https://github.com/CNNC-Lab/intscipro">Introduction to Scientific Programming</a></span>
+                                <span class="teaching-meta">PhD programme (idpIN), CNC-UC, University of Coimbra &middot; 2025–2026</span>
+                            </div>
+                            <div class="teaching-item">
+                                <span class="teaching-course">Systems &amp; Computational Neuroscience</span>
+                                <span class="teaching-meta">Advanced course (idpIN/PDBEB), CNC-UC &middot; 2026</span>
+                                <span class="teaching-highlight">Intensive course with international guest lecturers</span>
+                            </div>
+                            <div class="teaching-item">
+                                <span class="teaching-course">Neural Dynamics &amp; Computation</span>
+                                <span class="teaching-meta">Seminar series, CNC-UC (hybrid) &middot; 2026</span>
+                            </div>
+                            <div class="teaching-item">
                                 <span class="teaching-course">Neural Computation</span>
-                                <span class="teaching-meta">MSc AI, Radboud University &middot; 2021&ndash;2023</span>
+                                <span class="teaching-meta">MSc AI, Radboud University &middot; 2021–2023</span>
                                 <span class="teaching-highlight">9.5/10 student evaluations</span>
                             </div>
                             <div class="teaching-item">
                                 <span class="teaching-course">Reinforcement Learning</span>
-                                <span class="teaching-meta">BSc AI, Radboud University &middot; 2021&ndash;2023</span>
-                                <span class="teaching-highlight">250+ students &middot; Educational Innovation Award</span>
-                            </div>
-                            <div class="teaching-item">
-                                <span class="teaching-course"><a href="https://github.com/CNNC-Lab/intscipro-2025">Scientific Programming</a></span>
-                                <span class="teaching-meta">PhD programme (idpIN), CNC-UC, University of Coimbra &middot; 2025&ndash;2026</span>
-                            </div>
-                            <div class="teaching-item">
-                                <span class="teaching-course">Systems &amp; Computational Neuroscience</span>
-                                <span class="teaching-meta">Advanced block course (idpIN/PDBEB), CNC-UC &middot; 2026</span>
-                                <span class="teaching-highlight">5-day intensive with international guest lecturers</span>
-                            </div>
-                            <div class="teaching-item">
-                                <span class="teaching-course">Introduction to Scientific Programming with Python</span>
-                                <span class="teaching-meta">BSc Psychology, Ruhr-Universit&auml;t Bochum &middot; 2013&ndash;2017</span>
+                                <span class="teaching-meta">BSc AI, Radboud University &middot; 2021–2023</span>
+                                <span class="teaching-highlight">250+ students · Educational Innovation Award</span>
                             </div>
                         </div>
                     </div>
@@ -465,23 +489,28 @@
                         <h3>Guest Lectures &amp; Schools</h3>
                         <div class="teaching-items">
                             <div class="teaching-item">
+                                <span class="teaching-course">Summer School in Computational Biology</span>
+                                <span class="teaching-meta">University of Coimbra &middot; 2024–2026</span>
+                            </div>
+                            <div class="teaching-item">
                                 <span class="teaching-course">Synapse Assembly, Function and Plasticity</span>
-                                <span class="teaching-meta">PDBEB+idpIN doctoral programme, CNC-UC &middot; 2024&ndash;2026</span>
+                                <span class="teaching-meta">PDBEB and idpIN doctoral programmes, CNC-UC &middot; 2024–2026</span>
+                            </div>
+                            <div class="teaching-item">
+                                <span class="teaching-course">Neuroinspired Computing</span>
+                                <span class="teaching-meta">RWTH Aachen University and Forschungszentrum Jülich &middot; 2020–2026</span>
+                            </div>
+                            <div class="teaching-item">
+                                <span class="teaching-course">SymSeqBench tutorial</span>
+                                <span class="teaching-meta">Champalimaud Research Theory Seminar Series, Lisbon &middot; 2026</span>
                             </div>
                             <div class="teaching-item">
                                 <span class="teaching-course">Neuronal Circuits &amp; Behavior</span>
-                                <span class="teaching-meta">PDBEB doctoral programme, CNC-UC &middot; 2024&ndash;2026</span>
-                            </div>
-                            <div class="teaching-item">
-                                <span class="teaching-course">Spring/Fall School in Computational Neuroscience</span>
-                                <span class="teaching-meta">EITN, Paris &middot; 2019&ndash;2021</span>
-                            </div>
-                            <div class="teaching-item">
-                                <span class="teaching-course">Summer School in Computational Biology</span>
-                                <span class="teaching-meta">University of Coimbra &middot; 2024&ndash;2025</span>
+                                <span class="teaching-meta">PDBEB doctoral programme and MBCM master, University of Coimbra &middot; 2024–2025</span>
                             </div>
                         </div>
                     </div>
+<!-- TEACHING_END -->
                 </div>
             </div>
         </section>
@@ -491,7 +520,7 @@
             <div class="container">
                 <h2 class="section-title">Selected Publications</h2>
                 <p class="section-subtitle">
-                    For the full list and live citation metrics, see <a href="https://scholar.google.de/citations?user=NeD4kokAAAAJ&hl=en">Google Scholar</a>.
+                    For the full list and live citation metrics, see <a href="https://scholar.google.de/citations?user=NeD4kokAAAAJ&hl=en">Google Scholar</a>. All entries as <a href="publications.bib">BibTeX</a>.
                 </p>
 
                 <div class="pub-list">
@@ -536,7 +565,7 @@
                         <span class="pub-year">2023</span>
                         <div class="pub-body">
                             <p class="pub-title">The Tripod neuron: a minimal structural reduction of the dendritic tree</p>
-                            <p class="pub-meta">Quaresima, A., Fitz, H., <strong>Duarte, R.</strong>, Broek, D. van den, Hagoort, P., &amp; Petersson, K. M</p>
+                            <p class="pub-meta">Quaresima, A., Fitz, H., <strong>Duarte, R.</strong>, van den Broek, D., Hagoort, P., &amp; Petersson, K. M</p>
                             <p class="pub-venue"><em>The Journal of Physiology</em> &middot; <a href="https://doi.org/10.1113/JP283399">doi</a></p>
                         </div>
                     </article>
@@ -572,7 +601,7 @@
                         <span class="pub-year">2020</span>
                         <div class="pub-body">
                             <p class="pub-title">Neuronal spike-rate adaptation supports working memory in language processing</p>
-                            <p class="pub-meta">Fitz, H., Uhlmann, M., Van Den Broek, D., <strong>Duarte, R.</strong>, Hagoort, P., &amp; Petersson, K. M</p>
+                            <p class="pub-meta">Fitz, H., Uhlmann, M., van den Broek, D., <strong>Duarte, R.</strong>, Hagoort, P., &amp; Petersson, K. M</p>
                             <p class="pub-venue"><em>Proceedings of the National Academy of Sciences (PNAS)</em> &middot; <a href="https://doi.org/10.1073/pnas.2000222117">doi</a></p>
                         </div>
                     </article>
@@ -599,7 +628,7 @@
                         <span class="pub-year">2014</span>
                         <div class="pub-body">
                             <p class="pub-title">Dynamic stability of sequential stimulus representations in adapting neuronal networks</p>
-                            <p class="pub-meta"><strong>Duarte, R. C. F.</strong>, &amp; Morrison, A</p>
+                            <p class="pub-meta"><strong>Duarte, R.</strong>, &amp; Morrison, A</p>
                             <p class="pub-venue"><em>Frontiers in Computational Neuroscience</em> &middot; <a href="https://doi.org/10.3389/fncom.2014.00124">doi</a></p>
                         </div>
                     </article>
@@ -607,24 +636,29 @@
                 </div>
 
                 <details class="all-pubs">
-                    <summary class="all-pubs-toggle">All Publications (28)</summary>
+                    <summary class="all-pubs-toggle">All Publications (30)</summary>
                     <ol class="all-pubs-list" reversed>
 <!-- PUBS_START -->
                         <li class="all-pubs-entry">
-                            Barros, B., Figueiredo, R., &amp; Duarte, R. (2026). Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639926 <a href="https://doi.org/10.5281/zenodo.22639926">doi</a>
+                            Quaresima, A., Duarte, R., Hagoort, P., &amp; Fitz, H. (2027). Dendritic plateaus and inhibition let Hebbian assemblies learn serial order. Computational and Systems Neuroscience (COSYNE 2027), Montréal, Canada. [Conference abstract, accepted]
                         </li>
                         <li class="all-pubs-entry">
-                            Figueiredo, R., &amp; Duarte, R. (2026). Adaptive homeostasis: Coupling synaptic plasticity, homeostatic scaling, and intrinsic plasticity [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639877 <a href="https://doi.org/10.5281/zenodo.22639877">doi</a>
+                            Aleixo, B., Duarte, R., Sales, F., &amp; Castelo-Branco, M. (2026). Attractor dynamics of ambiguous face recognition in an interpretable recurrent neural network. 5th Annual Meeting of CIBIT, Coimbra, Portugal. [Conference abstract]
                         </li>
                         <li class="all-pubs-entry">
-                            Barros, B., &amp; Duarte, R. (2026). Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639869 <a href="https://doi.org/10.5281/zenodo.22639869">doi</a>
+                            Barros, B., Figueiredo, R., &amp; Duarte, R. (2026). Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons. 35th Annual Computational Neuroscience Meeting (CNS*2026). https://doi.org/10.5281/zenodo.22639926 [Conference abstract] <a href="https://doi.org/10.5281/zenodo.22639926">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Zajzon, B., Bouhadjar, Y., Fabre, M., Schmidt, F., Ostendorf, N., Neftci, E., Morrison, A., &amp; Duarte, R. (2025). SymSeqBench: A unified framework for the generation and analysis of rule-based symbolic sequences and datasets (No. arXiv:2512.24977; Version 1). arXiv. https://doi.org/10.48550/arXiv.2512.24977
- <a href="https://doi.org/10.48550/arXiv.2512.24977">doi</a>
+                            Figueiredo, R., &amp; Duarte, R. (2026). Adaptive homeostasis: Coupling synaptic plasticity, homeostatic scaling, and intrinsic plasticity. 35th Annual Computational Neuroscience Meeting (CNS*2026). https://doi.org/10.5281/zenodo.22639877 [Conference abstract] <a href="https://doi.org/10.5281/zenodo.22639877">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Quaresima, A., Fitz, H., Hagoort, P., &amp; Duarte, R. (2025). Nonlinear dendritic integration supports up-down states in single neurons. Journal of Neuroscience. https://doi.org/10.1523/JNEUROSCI.1701-24.2025 <a href="https://doi.org/10.1523/JNEUROSCI.1701-24.2025">doi</a>
+                            Barros, B., &amp; Duarte, R. (2026). Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks. 35th Annual Computational Neuroscience Meeting (CNS*2026). https://doi.org/10.5281/zenodo.22639869 [Conference abstract] <a href="https://doi.org/10.5281/zenodo.22639869">doi</a>
+                        </li>
+                        <li class="all-pubs-entry">
+                            Zajzon, B., Bouhadjar, Y., Fabre, M., Schmidt, F., Ostendorf, N., Neftci, E., Morrison, A., &amp; Duarte, R. (2025). SymSeqBench: A unified framework for the generation and analysis of rule-based symbolic sequences and datasets. arXiv. https://doi.org/10.48550/arXiv.2512.24977 [Preprint] <a href="https://doi.org/10.48550/arXiv.2512.24977">doi</a>
+                        </li>
+                        <li class="all-pubs-entry">
+                            Quaresima, A., Fitz, H., Hagoort, P., &amp; Duarte, R. (2025). Nonlinear dendritic integration supports Up–Down states in single neurons. The Journal of Neuroscience, 45(26), e1701242025. https://doi.org/10.1523/JNEUROSCI.1701-24.2025 <a href="https://doi.org/10.1523/JNEUROSCI.1701-24.2025">doi</a>
                         </li>
                         <li class="all-pubs-entry">
                             Jiang, H.-J., Qi, G., Duarte, R., Feldmeyer, D., &amp; van Albada, S. J. (2024). A layered microcircuit model of somatosensory cortex with three interneuron types and cell-type-specific short-term plasticity. Cerebral Cortex, 34(9), bhae378. https://doi.org/10.1093/cercor/bhae378 <a href="https://doi.org/10.1093/cercor/bhae378">doi</a>
@@ -633,72 +667,67 @@
                             Korcsak-Gorzo, A., Linssen, C., Albers, J., Dasbach, S., Duarte, R., Kunkel, S., Morrison, A., Senk, J., Stapmanns, J., Tetzlaff, T., Diesmann, M., &amp; van Albada, S. J. (2024). Phenomenological modeling of diverse and heterogeneous synaptic dynamics at natural density. In J. H. R. Lübke &amp; A. Rollenhagen (Eds.), New Aspects in Analyzing the Synaptic Organization of the Brain (pp. 277–321). Springer US. https://doi.org/10.1007/978-1-0716-4019-7_15 <a href="https://doi.org/10.1007/978-1-0716-4019-7_15">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Quaresima, A., Fitz, H., Duarte, R., Broek, D. van den, Hagoort, P., &amp; Petersson, K. M. (2023). The Tripod neuron: A minimal structural reduction of the dendritic tree. The Journal of Physiology, 601(15), 3265–3295. https://doi.org/10.1113/JP283399 <a href="https://doi.org/10.1113/JP283399">doi</a>
+                            Quaresima, A., Fitz, H., Duarte, R., van den Broek, D., Hagoort, P., &amp; Petersson, K. M. (2023). The Tripod neuron: A minimal structural reduction of the dendritic tree. The Journal of Physiology, 601(15), 3265–3295. https://doi.org/10.1113/JP283399 <a href="https://doi.org/10.1113/JP283399">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Schulte to Brinke, T., Dick, M., Duarte, R., &amp; Morrison, A. (2023). A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems. Scientific Reports, 13, 10517. https://doi.org/10.1038/s41598-023-37604-0 <a href="https://doi.org/10.1038/s41598-023-37604-0">doi</a>
+                            Schulte to Brinke, T., Dick, M., Duarte, R., &amp; Morrison, A. (2023). A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems. Scientific Reports, 13(1), 10517. https://doi.org/10.1038/s41598-023-37604-0 <a href="https://doi.org/10.1038/s41598-023-37604-0">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Zajzon, B., Duarte, R., &amp; Morrison, A. (2023). Toward reproducible models of sequence learning: Replication and analysis of a modular spiking network with reward-based learning. Frontiers in Integrative Neuroscience, 17. https://doi.org/10.3389/fnint.2023.935177 <a href="https://doi.org/10.3389/fnint.2023.935177">doi</a>
+                            Zajzon, B., Duarte, R., &amp; Morrison, A. (2023). Toward reproducible models of sequence learning: Replication and analysis of a modular spiking network with reward-based learning. Frontiers in Integrative Neuroscience, 17, 935177. https://doi.org/10.3389/fnint.2023.935177 <a href="https://doi.org/10.3389/fnint.2023.935177">doi</a>
                         </li>
                         <li class="all-pubs-entry">
                             Zajzon, B., Dahmen, D., Morrison, A., &amp; Duarte, R. (2023). Signal denoising through topographic modularity of neural circuits. eLife, 12, e77009. https://doi.org/10.7554/eLife.77009 <a href="https://doi.org/10.7554/eLife.77009">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Schulte to Brinke, T., Duarte, R., &amp; Morrison, A. (2022). Characteristic columnar connectivity caters to cortical computation: Replication, simulation, and evaluation of a microcircuit model. Frontiers in Integrative Neuroscience, 16. https://doi.org/10.3389/fnint.2022.923468 <a href="https://doi.org/10.3389/fnint.2022.923468">doi</a>
+                            Schulte to Brinke, T., Duarte, R., &amp; Morrison, A. (2022). Characteristic columnar connectivity caters to cortical computation: Replication, simulation, and evaluation of a microcircuit model. Frontiers in Integrative Neuroscience, 16, 923468. https://doi.org/10.3389/fnint.2022.923468 <a href="https://doi.org/10.3389/fnint.2022.923468">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Weidel, P., Duarte, R., &amp; Morrison, A. (2021). Unsupervised Learning and Clustered Connectivity Enhance Reinforcement Learning in Spiking Neural Networks. Frontiers in Computational Neuroscience, 15. https://doi.org/10.3389/fncom.2021.543872 <a href="https://doi.org/10.3389/fncom.2021.543872">doi</a>
-                        </li>
-                        <li class="all-pubs-entry">
-                            Fitz, H., Uhlmann, M., Van Den Broek, D., Duarte, R., Hagoort, P., &amp; Petersson, K. M. (2020). Neuronal spike-rate adaptation supports working memory in language processing. Proceedings of the National Academy of Sciences of the United States of America, 117(34), 20881–20889. https://doi.org/10.1073/pnas.2000222117
- <a href="https://doi.org/10.1073/pnas.2000222117">doi</a>
-                        </li>
-                        <li class="all-pubs-entry">
-                            Zajzon, B., Mahmoudian, S., Morrison, A., &amp; Duarte, R. (2019). Passing the Message: Representation Transfer in Modular Balanced Networks. Frontiers in Computational Neuroscience, 13, 79. https://doi.org/10.3389/fncom.2019.00079 <a href="https://doi.org/10.3389/fncom.2019.00079">doi</a>
+                            Weidel, P., Duarte, R., &amp; Morrison, A. (2021). Unsupervised learning and clustered connectivity enhance reinforcement learning in spiking neural networks. Frontiers in Computational Neuroscience, 15, 543872. https://doi.org/10.3389/fncom.2021.543872 <a href="https://doi.org/10.3389/fncom.2021.543872">doi</a>
                         </li>
                         <li class="all-pubs-entry">
                             Bachmann, C., Tetzlaff, T., Duarte, R., &amp; Morrison, A. (2020). Firing rate homeostasis counteracts changes in stability of recurrent neural networks caused by synapse loss in Alzheimer’s disease. PLOS Computational Biology, 16(8), e1007790. https://doi.org/10.1371/journal.pcbi.1007790 <a href="https://doi.org/10.1371/journal.pcbi.1007790">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R., &amp; Morrison, A. (2019). Leveraging heterogeneity for neural computation with fading memory in layer 2/3 cortical microcircuits. PLOS Computational Biology, 15(4), e1006781. https://doi.org/10.1371/journal.pcbi.1006781
- <a href="https://doi.org/10.1371/journal.pcbi.1006781">doi</a>
+                            Fitz, H., Uhlmann, M., van den Broek, D., Duarte, R., Hagoort, P., &amp; Petersson, K. M. (2020). Neuronal spike-rate adaptation supports working memory in language processing. Proceedings of the National Academy of Sciences, 117(34), 20881–20889. https://doi.org/10.1073/pnas.2000222117 <a href="https://doi.org/10.1073/pnas.2000222117">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R., Uhlmann, M., van den Broek, D., Fitz, H., Petersson, K. M., &amp; Morrison, A. (2018). Encoding symbolic sequences with spiking neural reservoirs. Proceedings of the International Joint Conference on Neural Networks, 2018-July, 1–8. https://doi.org/10.1109/IJCNN.2018.8489114 <a href="https://doi.org/10.1109/IJCNN.2018.8489114">doi</a>
+                            Zajzon, B., Mahmoudian, S., Morrison, A., &amp; Duarte, R. (2019). Passing the message: Representation transfer in modular balanced networks. Frontiers in Computational Neuroscience, 13, 79. https://doi.org/10.3389/fncom.2019.00079 <a href="https://doi.org/10.3389/fncom.2019.00079">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Zajzon, B., Duarte, R., &amp; Morrison, A. (2018). Transferring State Representations in Hierarchical Spiking Neural Networks. Proceedings of the International Joint Conference on Neural Networks, 2018-July, 1–9. https://doi.org/10.1109/IJCNN.2018.8489135 <a href="https://doi.org/10.1109/IJCNN.2018.8489135">doi</a>
+                            Duarte, R., &amp; Morrison, A. (2019). Leveraging heterogeneity for neural computation with fading memory in layer 2/3 cortical microcircuits. PLOS Computational Biology, 15(4), e1006781. https://doi.org/10.1371/journal.pcbi.1006781 <a href="https://doi.org/10.1371/journal.pcbi.1006781">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R. (2018). State-dependent processing with Spiking Neural Networks [Doctoral dissertation]. Albert-Ludvigs Universitat Freiburg. <a href="http://hdl.handle.net/2128/19337">http://hdl.handle.net/2128/19337</a>
+                            Duarte, R., Uhlmann, M., van den Broek, D., Fitz, H., Petersson, K. M., &amp; Morrison, A. (2018). Encoding symbolic sequences with spiking neural reservoirs. 2018 International Joint Conference on Neural Networks (IJCNN), 1–8. https://doi.org/10.1109/IJCNN.2018.8489114 <a href="https://doi.org/10.1109/IJCNN.2018.8489114">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            The best spike filter kernel is a neuron <a href="https://ccneuro.org/2017/abstracts/abstract_3000204.pdf">https://ccneuro.org/2017/abstracts/abstract_3000204.pdf</a>
+                            Zajzon, B., Duarte, R., &amp; Morrison, A. (2018). Transferring state representations in hierarchical spiking neural networks. 2018 International Joint Conference on Neural Networks (IJCNN), 1–9. https://doi.org/10.1109/IJCNN.2018.8489135 <a href="https://doi.org/10.1109/IJCNN.2018.8489135">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R., Seeholzer, A., Zilles, K., &amp; Morrison, A. (2017). Synaptic patterning and the timescales of cortical dynamics. Current Opinion in Neurobiology, 43, 156–165. https://doi.org/10.1016/j.conb.2017.02.007
- <a href="https://doi.org/10.1016/j.conb.2017.02.007">doi</a>
+                            Duarte, R. (2018). State-dependent processing in spiking neural networks [Doctoral dissertation, Albert-Ludwigs-Universität Freiburg; University of Edinburgh]. http://hdl.handle.net/2128/19337 <a href="http://hdl.handle.net/2128/19337">link</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Weidel, P., Djurfeldt, M., Duarte, R., &amp; Morrison, A. (2016). Closed loop interactions between spiking neural network and robotic simulators based on MUSIC and ROS. Frontiers in Neuroinformatics, 10(31), 1–19. https://doi.org/10.3389/fninf.2016.00031
- <a href="https://doi.org/10.3389/fninf.2016.00031">doi</a>
+                            van den Broek, D., Uhlmann, M., Fitz, H., Duarte, R., Hagoort, P., &amp; Petersson, K. M. (2017). The best spike filter kernel is a neuron. Conference on Cognitive Computational Neuroscience (CCN 2017). [Extended abstract] <a href="https://ccneuro.org/2017/abstracts/abstract_3000204.pdf">https://ccneuro.org/2017/abstracts/abstract_3000204.pdf</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R. (2015). Expansion and State-Dependent Variability along Sensory Processing Streams. The Journal of Neuroscience, 35(19), 7315–7316. https://doi.org/10.1523/JNEUROSCI.0874-15.2015 <a href="https://doi.org/10.1523/JNEUROSCI.0874-15.2015">doi</a>
+                            Duarte, R., Seeholzer, A., Zilles, K., &amp; Morrison, A. (2017). Synaptic patterning and the timescales of cortical dynamics. Current Opinion in Neurobiology, 43, 156–165. https://doi.org/10.1016/j.conb.2017.02.007 <a href="https://doi.org/10.1016/j.conb.2017.02.007">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Toledo-Suárez, C., Duarte, R., &amp; Morrison, A. (2014). Liquid computing on and off the edge of chaos with a striatal microcircuit. Frontiers in Computational Neuroscience, 8(November), 130. https://doi.org/10.3389/fncom.2014.00130 <a href="https://doi.org/10.3389/fncom.2014.00130">doi</a>
+                            Weidel, P., Djurfeldt, M., Duarte, R., &amp; Morrison, A. (2016). Closed loop interactions between spiking neural network and robotic simulators based on MUSIC and ROS. Frontiers in Neuroinformatics, 10, 31. https://doi.org/10.3389/fninf.2016.00031 <a href="https://doi.org/10.3389/fninf.2016.00031">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R. C. F., &amp; Morrison, A. (2014). Dynamic stability of sequential stimulus representations in adapting neuronal networks. Frontiers in Computational Neuroscience, 8(October), 124. https://doi.org/10.3389/fncom.2014.00124 <a href="https://doi.org/10.3389/fncom.2014.00124">doi</a>
+                            Duarte, R. (2015). Expansion and state-dependent variability along sensory processing streams. The Journal of Neuroscience, 35(19), 7315–7316. https://doi.org/10.1523/JNEUROSCI.0874-15.2015 <a href="https://doi.org/10.1523/JNEUROSCI.0874-15.2015">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R., Seriès, P., &amp; Morrison, A. (2014). Self-Organized Artificial Grammar Learning in Spiking Neural Networks. In P. Bello, M. Guarini, M. McShane, &amp; B. Scassellati (Eds.), Proceedings of the Annual Meeting of the Cognitive Science Society (Vol. 36, Issue 36, pp. 427–432). Cognitive Science Society. https://escholarship.org/uc/item/75j1b2t0 <a href="https://escholarship.org/uc/item/75j1b2t0">link</a>
+                            Toledo-Suárez, C., Duarte, R., &amp; Morrison, A. (2014). Liquid computing on and off the edge of chaos with a striatal microcircuit. Frontiers in Computational Neuroscience, 8, 130. https://doi.org/10.3389/fncom.2014.00130 <a href="https://doi.org/10.3389/fncom.2014.00130">doi</a>
                         </li>
                         <li class="all-pubs-entry">
-                            Duarte, R. (2011). Self-organized sequence processing in recurrent neural networks with multiple interacting plasticity mechanisms [University of Algarve]. http://sapientia.ualg.pt/handle/10400.1/3786
- <a href="http://hdl.handle.net/10400.1/3786">link</a>
+                            Duarte, R., &amp; Morrison, A. (2014). Dynamic stability of sequential stimulus representations in adapting neuronal networks. Frontiers in Computational Neuroscience, 8, 124. https://doi.org/10.3389/fncom.2014.00124 <a href="https://doi.org/10.3389/fncom.2014.00124">doi</a>
+                        </li>
+                        <li class="all-pubs-entry">
+                            Duarte, R., Seriès, P., &amp; Morrison, A. (2014). Self-organized artificial grammar learning in spiking neural networks. In P. Bello, M. Guarini, M. McShane, &amp; B. Scassellati (Eds.), Proceedings of the 36th Annual Conference of the Cognitive Science Society (pp. 427–432). Cognitive Science Society. https://escholarship.org/uc/item/75j1b2t0 <a href="https://escholarship.org/uc/item/75j1b2t0">link</a>
+                        </li>
+                        <li class="all-pubs-entry">
+                            Duarte, R. (2011). Self-organized sequence processing in recurrent neural networks with multiple interacting plasticity mechanisms [Master&#x27;s thesis, University of Algarve]. http://sapientia.ualg.pt/handle/10400.1/3786 <a href="http://hdl.handle.net/10400.1/3786">link</a>
                         </li>
 <!-- PUBS_END -->
                     </ol>
