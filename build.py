@@ -111,6 +111,56 @@ def sync_from_nocodb():
     return pubs
 
 
+def sync_profile():
+    """Career entries and Scholar numbers -> data/career.json, data/profile.json."""
+    career = [
+        {k: f.get(k) or "" for k in ("Title", "Institution", "Period", "Badge", "Description")}
+        for f in sorted(fetch_nocodb_table("Career"), key=lambda f: f.get("End") or "9999", reverse=True)
+        if f.get("Published") and f.get("On profile page")
+    ]
+    if not career:
+        sys.exit("ERROR: no published Career rows; nothing written")
+    (DATA_DIR / "career.json").write_text(json.dumps(career, indent=2, ensure_ascii=False))
+    path = DATA_DIR / "profile.json"
+    profile = json.loads(path.read_text())
+    keys = {"Citations": "citations", "h-index": "h_index", "i10-index": "i10_index"}
+    for f in fetch_nocodb_table("Profile"):
+        if f["Name"] in keys and re.fullmatch(r"\d+", f.get("Value") or ""):
+            profile["metrics"][keys[f["Name"]]] = int(f["Value"])
+            profile["metrics"]["last_updated"] = f.get("Checked on") or ""
+    path.write_text(json.dumps(profile, indent=2, ensure_ascii=False) + "\n")
+    print(f"Fetched Career ({len(career)} entries) and Profile")
+
+
+def make_career_html(career: list[dict]) -> str:
+    out = []
+    for c in career:
+        badge = f' <span class="tenure-badge">{html.escape(c["Badge"])}</span>' if c["Badge"] else ""
+        detail = ""
+        if c["Description"]:
+            detail = f'\n                            <p class="timeline-detail">{html.escape(c["Description"], quote=False)}</p>'
+        out.append(f"""                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">{html.escape(c["Period"])}</span>
+                            <h3>{html.escape(c["Title"])}{badge}</h3>
+                            <p class="timeline-org">{html.escape(c["Institution"])}</p>{detail}
+                        </div>
+                    </div>""")
+    return "\n".join(out)
+
+
+def fill(content: str, name: str, body: str) -> str:
+    """Replace what stands between <!-- NAME_START --> and <!-- NAME_END -->."""
+    new, n = re.subn(
+        rf"(<!-- {name}_START -->).*?(<!-- {name}_END -->)",
+        lambda m: f"{m[1]}\n{body}\n{m[2]}", content, flags=re.DOTALL,
+    )
+    if n != 1:
+        sys.exit(f"ERROR: {n} {name} blocks in index.html, expected one")
+    return new
+
+
 def normalize_doi_url(doi: str, fallback_url: str = "") -> str:
     """Normalize a DOI string to a full https URL."""
     if not doi:
@@ -269,6 +319,10 @@ def rebuild_index(pubs: list[dict]):
             f'All Publications ({len(pubs)})',
             new_content,
         )
+        new_content = fill(new_content, "FEATURED", "\n\n".join(make_pub_card_html(p) for p in pubs if p["featured"]))
+        career = DATA_DIR / "career.json"
+        if career.exists():
+            new_content = fill(new_content, "CAREER", make_career_html(json.loads(career.read_text())))
         # Update profile metrics
         new_content = update_profile_metrics(new_content)
 
@@ -329,6 +383,7 @@ if __name__ == "__main__":
         list_tables()
     elif args.sync:
         pubs = sync_from_nocodb()
+        sync_profile()
         rebuild_index(pubs)
         update_sitemap()
     elif args.rebuild:

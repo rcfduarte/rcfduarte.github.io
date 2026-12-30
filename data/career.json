@@ -1,0 +1,37 @@
+[
+  {
+    "Title": "Principal Investigator & Assistant Researcher",
+    "Institution": "Center for Neuroscience and Cell Biology (CNC-UC), University of Coimbra",
+    "Period": "2024 – present",
+    "Badge": "",
+    "Description": "Leading the Computational Neuroscience & Neural Computation group. PI on FCT-funded research on heterosynaptic plasticity and compartmentalized learning."
+  },
+  {
+    "Title": "Assistant Professor of Cognitive AI",
+    "Institution": "Department of Artificial Intelligence, Radboud University, Nijmegen",
+    "Period": "2021 – 2023",
+    "Badge": "tenured",
+    "Description": "Designed and taught Neural Computation (MSc) and Reinforcement Learning (BSc, 250+ students). Tenure awarded 1.5 years ahead of schedule. Educational Innovation Award."
+  },
+  {
+    "Title": "Postdoctoral Researcher",
+    "Institution": "Institute of Neuroscience and Medicine (INM-6), Forschungszentrum Jülich",
+    "Period": "2018 – 2021",
+    "Badge": "",
+    "Description": "Led research projects on functional neural architectures and synaptic dynamics. JARA-HPC computing allocation (50M+ core-hours). Guest Researcher at the Max Planck Institute for Psycholinguistics."
+  },
+  {
+    "Title": "Doctoral Researcher",
+    "Institution": "Erasmus Mundus EuroSPIN — Albert-Ludwigs-Universität Freiburg & University of Edinburgh",
+    "Period": "2011 – 2018",
+    "Badge": "summa cum laude",
+    "Description": "Joint PhD programme across Freiburg, Edinburgh, Bochum, and Jülich. Thesis: “State-dependent processing in Spiking Neural Networks.”"
+  },
+  {
+    "Title": "MSc Cognitive Neuroscience & BSc Pharmaceutical Sciences",
+    "Institution": "University of Algarve (MSc, Distinction) · University of Coimbra (BSc)",
+    "Period": "2009 – 2011",
+    "Badge": "",
+    "Description": ""
+  }
+]

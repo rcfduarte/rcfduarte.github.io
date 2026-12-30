@@ -1,5 +1,41 @@
 [
   {
+    "title": "Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons",
+    "apa": "Barros, B., Figueiredo, R., & Duarte, R. (2026). Compartmentalized learning through coupled electrochemical adaptation in cortical pyramidal neurons [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639926",
+    "journal": "Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026)",
+    "doi": "doi.org/10.5281/zenodo.22639926",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.22639926",
+    "date": "2026-09-07",
+    "year": "2026",
+    "type": "Conference Paper",
+    "featured": false,
+    "impact": 0
+  },
+  {
+    "title": "Adaptive Homeostasis: Coupling Synaptic Plasticity, Homeostatic Scaling, and Intrinsic Plasticity",
+    "apa": "Figueiredo, R., & Duarte, R. (2026). Adaptive homeostasis: Coupling synaptic plasticity, homeostatic scaling, and intrinsic plasticity [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639877",
+    "journal": "Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026)",
+    "doi": "doi.org/10.5281/zenodo.22639877",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.22639877",
+    "date": "2026-09-07",
+    "year": "2026",
+    "type": "Conference Paper",
+    "featured": false,
+    "impact": 0
+  },
+  {
+    "title": "Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks",
+    "apa": "Barros, B., & Duarte, R. (2026). Compartment-specific calcium dynamics drive local, co-dependent excitatory and inhibitory plasticity in cortical networks [Conference abstract]. Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026). Zenodo. https://doi.org/10.5281/zenodo.22639869",
+    "journal": "Proceedings of the 35th Annual Computational Neuroscience Meeting (CNS*2026)",
+    "doi": "doi.org/10.5281/zenodo.22639869",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.22639869",
+    "date": "2026-09-07",
+    "year": "2026",
+    "type": "Conference Paper",
+    "featured": false,
+    "impact": 0
+  },
+  {
     "title": "SymSeqBench: a unified framework for the generation and analysis of rule-based symbolic sequences and datasets",
     "apa": "Zajzon, B., Bouhadjar, Y., Fabre, M., Schmidt, F., Ostendorf, N., Neftci, E., Morrison, A., & Duarte, R. (2025). SymSeqBench: A unified framework for the generation and analysis of rule-based symbolic sequences and datasets (No. arXiv:2512.24977; Version 1). arXiv. https://doi.org/10.48550/arXiv.2512.24977\n",
     "journal": "arXiv",
@@ -36,7 +72,7 @@
     "impact": 2
   },
   {
-    "title": "Phenomenological modeling of diverse and heterogenenous synaptic dynamics at natural density",
+    "title": "Phenomenological modeling of diverse and heterogeneous synaptic dynamics at natural density",
     "apa": "Korcsak-Gorzo, A., Linssen, C., Albers, J., Dasbach, S., Duarte, R., Kunkel, S., Morrison, A., Senk, J., Stapmanns, J., Tetzlaff, T., Diesmann, M., & van Albada, S. J. (2024). Phenomenological modeling of diverse and heterogeneous synaptic dynamics at natural density. In J. H. R. Lübke & A. Rollenhagen (Eds.), New Aspects in Analyzing the Synaptic Organization of the Brain (pp. 277–321). Springer US. https://doi.org/10.1007/978-1-0716-4019-7_15",
     "journal": "New Aspects in Analyzing the Synaptic Organization of the Brain",
     "doi": "doi.org/10.1007/978-1-0716-4019-7_15",
@@ -46,6 +82,18 @@
     "type": "Book Section",
     "featured": true,
     "impact": 0
+  },
+  {
+    "title": "The Tripod neuron: a minimal structural reduction of the dendritic tree",
+    "apa": "Quaresima, A., Fitz, H., Duarte, R., Broek, D. van den, Hagoort, P., & Petersson, K. M. (2023). The Tripod neuron: A minimal structural reduction of the dendritic tree. The Journal of Physiology, 601(15), 3265–3295. https://doi.org/10.1113/JP283399",
+    "journal": "The Journal of Physiology",
+    "doi": "doi.org/10.1113/JP283399",
+    "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP283399",
+    "date": "2023-08-01",
+    "year": "2023",
+    "type": "Journal Article",
+    "featured": true,
+    "impact": 5
   },
   {
     "title": "A refined information processing capacity metric allows an in-depth analysis of memory and nonlinearity trade-offs in neurocomputational systems",
@@ -96,18 +144,6 @@
     "impact": 4
   },
   {
-    "title": "The Tripod neuron: a minimal structural reduction of the dendritic tree",
-    "apa": "Quaresima, A., Fitz, H., Duarte, R., Broek, D. van den, Hagoort, P., & Petersson, K. M. (2023). The Tripod neuron: A minimal structural reduction of the dendritic tree. The Journal of Physiology, 601(15), 3265–3295. https://doi.org/10.1113/JP283399",
-    "journal": "The Journal of Physiology",
-    "doi": "doi.org/10.1113/JP283399",
-    "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP283399",
-    "date": "2022-09-28",
-    "year": "2022",
-    "type": "Journal Article",
-    "featured": true,
-    "impact": 5
-  },
-  {
     "title": "Unsupervised learning and clustered connectivity enhance reinforcement learning in Spiking Neural Networks",
     "apa": "Weidel, P., Duarte, R., & Morrison, A. (2021). Unsupervised Learning and Clustered Connectivity Enhance Reinforcement Learning in Spiking Neural Networks. Frontiers in Computational Neuroscience, 15. https://doi.org/10.3389/fncom.2021.543872",
     "journal": "Frontiers in Computational Neuroscience",
@@ -133,7 +169,7 @@
   },
   {
     "title": "Passing the Message: Representation Transfer in Modular Balanced Networks",
-    "apa": "Zajzon, B., Duarte, R., Mahmoudian, S., Morrison, A., & Duarte, R. (2019). Passing the Message: Representation Transfer in Modular Balanced Networks. Frontiers in Computational Neuroscience, 13(December), 79. https://doi.org/10.3389/fncom.2019.00079",
+    "apa": "Zajzon, B., Mahmoudian, S., Morrison, A., & Duarte, R. (2019). Passing the Message: Representation Transfer in Modular Balanced Networks. Frontiers in Computational Neuroscience, 13, 79. https://doi.org/10.3389/fncom.2019.00079",
     "journal": "Frontiers in Computational Neuroscience",
     "doi": "doi.org/10.3389/fncom.2019.00079",
     "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2019.00079/full",
@@ -169,9 +205,9 @@
   },
   {
     "title": "Encoding symbolic sequences with spiking neural reservoirs",
-    "apa": "Duarte, R., Uhlmann, M., van den Broeck, D., Fitz, H., Petersson, K. M., & Morrison, A. (2018). Encoding symbolic sequences with spiking neural reservoirs. Proceedings of the International Joint Conference on Neural Networks, 2018-July, 1–8. https://doi.org/10.1109/IJCNN.2018.8489114",
+    "apa": "Duarte, R., Uhlmann, M., van den Broek, D., Fitz, H., Petersson, K. M., & Morrison, A. (2018). Encoding symbolic sequences with spiking neural reservoirs. Proceedings of the International Joint Conference on Neural Networks, 2018-July, 1–8. https://doi.org/10.1109/IJCNN.2018.8489114",
     "journal": "Proceedings of the 2018 International Joint Conference on Neural Networks (IJCNN)",
-    "doi": "doi.org/10.1109/IJCNN.2018.848911",
+    "doi": "doi.org/10.1109/IJCNN.2018.8489114",
     "url": "https://ieeexplore.ieee.org/document/8489114",
     "date": "2018-10-15",
     "year": "2018",
